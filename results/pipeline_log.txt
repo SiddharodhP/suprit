@@ -1,0 +1,30 @@
+[1/5] Input : C:\Users\Suprit Halingali\OneDrive\Desktop\5th sem EL\dataset\raw\IndiGenomes_Variants.vcf.gz
+      Size  : 141,404,347 bytes
+[2/5] Streaming and classifying records ...
+      2,000,000 records  (12s)
+      4,000,000 records  (22s)
+      6,000,000 records  (34s)
+      8,000,000 records  (45s)
+      10,000,000 records  (56s)
+      12,000,000 records  (67s)
+      14,000,000 records  (79s)
+      16,000,000 records  (90s)
+      18,000,000 records  (101s)
+      Parsed 18,016,257 records in 102s
+[3/5] Building database indexes ...
+      Indexes built in 22s
+[4/5] Writing processed outputs ...
+[5/5] Done.
+
+  Records           : 18,016,257
+  ALT alleles       : 18,016,257
+  Multiallelic rows : 0
+  SNV               : 16,079,000
+  Insertion         : 953,017
+  Deletion          : 984,240
+  MNV               : 0
+  Complex           : 0
+  Ti/Tv             : 1.2255
+  Distinct contigs  : 630
+  Database          : 889,151,488 bytes
+

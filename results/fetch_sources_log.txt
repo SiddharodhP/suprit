@@ -1,0 +1,55 @@
+[1/3] Resolving current Ensembl release ...
+      Ensembl release 116
+[2/3] Downloading Ensembl GTF (gene / transcript / exon / CDS coordinates) ...
+      Homo_sapiens.GRCh38.116.chr.gtf.gz: 21 / 141 MB (15%)
+      Homo_sapiens.GRCh38.116.chr.gtf.gz: 42 / 141 MB (30%)
+      Homo_sapiens.GRCh38.116.chr.gtf.gz: 63 / 141 MB (45%)
+      Homo_sapiens.GRCh38.116.chr.gtf.gz: 84 / 141 MB (59%)
+      Homo_sapiens.GRCh38.116.chr.gtf.gz: 105 / 141 MB (74%)
+      Homo_sapiens.GRCh38.116.chr.gtf.gz: 126 / 141 MB (89%)
+Traceback (most recent call last):
+  File "C:\Users\Suprit Halingali\OneDrive\Desktop\5th sem EL\src\annotation\fetch_sources.py", line 201, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "C:\Users\Suprit Halingali\OneDrive\Desktop\5th sem EL\src\annotation\fetch_sources.py", line 146, in main
+    gtf_meta = download(gtf_url, gtf_path, args.force)
+  File "C:\Users\Suprit Halingali\OneDrive\Desktop\5th sem EL\src\annotation\fetch_sources.py", line 81, in download
+    chunk = resp.read(1 << 20)
+  File "C:\Program Files\Python314\Lib\http\client.py", line 484, in read
+    s = self.fp.read(amt)
+  File "C:\Program Files\Python314\Lib\socket.py", line 725, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Program Files\Python314\Lib\ssl.py", line 1304, in recv_into
+    return self.read(nbytes, buffer)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python314\Lib\ssl.py", line 1138, in read
+    return self._sslobj.read(len, buffer)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TimeoutError: The read operation timed out
+[1/3] Resolving current Ensembl release ...
+      Ensembl release 116
+[2/3] Downloading Ensembl GTF (gene / transcript / exon / CDS coordinates) ...
+      Homo_sapiens.GRCh38.116.chr.gtf.gz: resuming at 138 MB (attempt 1/8)
+      Homo_sapiens.GRCh38.116.chr.gtf.gz: done, 141.0 MB in 3s
+[3/3] Downloading ClinVar GRCh38 VCF (clinical significance assertions) ...
+      clinvar_GRCh38.vcf.gz: 21 / 202 MB (10%)
+      clinvar_GRCh38.vcf.gz: 42 / 202 MB (21%)
+      clinvar_GRCh38.vcf.gz: 63 / 202 MB (31%)
+      clinvar_GRCh38.vcf.gz: 84 / 202 MB (42%)
+      clinvar_GRCh38.vcf.gz: 105 / 202 MB (52%)
+      clinvar_GRCh38.vcf.gz: 126 / 202 MB (62%)
+      clinvar_GRCh38.vcf.gz: 147 / 202 MB (73%)
+      clinvar_GRCh38.vcf.gz: 168 / 202 MB (83%)
+      clinvar_GRCh38.vcf.gz: 189 / 202 MB (94%)
+      clinvar_GRCh38.vcf.gz: done, 201.6 MB in 637s
+
+      Reading ClinVar header for version information ...
+        file_date: 2026-11-08
+        source: ClinVar
+        reference: GRCh38
+        id_line: ##ID=<Description="ClinVar Variation ID">
+
+      Provenance written to dataset\annotation_sources\sources_provenance.json
+      Done.
+EXIT=0

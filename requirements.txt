@@ -1,0 +1,31 @@
+# GenomePredict India - Python dependencies
+#
+# Phases 1-4 (VCF processing, annotation, prioritisation) use the Python
+# standard library ONLY and need nothing from this file. They are run with
+# `python -I` (isolated mode) to prove that.
+#
+# This file covers the web application (Flask) and the Phase 5 machine-learning
+# work (scikit-learn and friends). Those must be run with plain `python`,
+# because `-I` hides per-user site-packages.
+#
+# Install with:   pip install -r requirements.txt
+
+# --- web application ---------------------------------------------------
+Flask==3.1.3
+reportlab==5.1.3
+
+# --- machine learning (Phase 5) ---------------------------------------
+scikit-learn==1.7.2
+numpy==2.3.4
+pandas==2.3.3
+scipy==1.16.2
+joblib==1.5.2
+
+# --- optional ----------------------------------------------------------
+# matplotlib==3.11.0   # installed, not required by any script
+#
+# Deliberately NOT used:
+#   xgboost  - not installed; sklearn GradientBoostingClassifier substitutes
+#   shap     - not installed; permutation importance used instead
+#   fastapi  - installed but broken in this environment (needs pydantic v2,
+#              pydantic 1.10.26 is present), so Flask is used

@@ -1,0 +1,41 @@
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+*credentials*
+
+# Raw VCF and downloaded reference databases (see README, "Files not in the GitHub repository")
+dataset/raw/*
+!dataset/raw/.gitkeep
+*.vcf
+*.vcf.gz
+*.gtf.gz
+
+# Generated SQLite databases and the API cache
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Python and Node
+__pycache__/
+*.pyc
+venv/
+.venv/
+env/
+node_modules/
+
+# Local backups and runtime logs
+docs/backup_*/
+results/server_log.txt
+results/startbat_log.txt
+
+# Office lock files, OS and editor files
+~$*
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+.claude/

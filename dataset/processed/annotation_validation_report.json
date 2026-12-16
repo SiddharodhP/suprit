@@ -1,0 +1,345 @@
+{
+  "generated_at_utc": "2026-11-11T15:34:55+00:00",
+  "purpose": "Validate the final annotation state used by the Phase 5 experiment.",
+  "assembly": {
+    "variant_file_reference": "GCF_000001405.39",
+    "variant_file_assembly": "GRCh38 (hg38)",
+    "annotation_assembly": "GRCh38",
+    "ensembl_release": "116",
+    "gtf_file": "Homo_sapiens.GRCh38.116.chr.gtf.gz",
+    "clinvar_file_date": "2026-11-08",
+    "clinvar_reference": "GRCh38",
+    "vep_release_phase3": "116",
+    "vep_release_extension": "116",
+    "vep_records_total": "9766",
+    "vep_extension_added": "4596",
+    "all_sources_grch38": true
+  },
+  "labels": {
+    "labelled_variants": 5944,
+    "pathogenic": 457,
+    "benign": 5487,
+    "imbalance_ratio": 12.01,
+    "majority_class_accuracy": 0.923116
+  },
+  "record_validity": {
+    "non_primary_chromosome": 0,
+    "invalid_position": 0,
+    "invalid_ref": 0,
+    "invalid_alt": 0,
+    "duplicate_coordinates": 0,
+    "duplicate_variant_ids": 0,
+    "all_valid": true
+  },
+  "vep_outcome": {
+    "submitted": 5944,
+    "successfully_annotated": 5944,
+    "not_annotated": 0,
+    "annotated_without_consequence": 0,
+    "annotated_without_impact": 0,
+    "coverage_percent": 100.0,
+    "unannotated_examples": [],
+    "note": "Variants without a VEP record are excluded from the experiment and counted here. They are not discarded silently."
+  },
+  "coverage_by_chromosome": {
+    "1": {
+      "labelled": 573,
+      "annotated": 573,
+      "pathogenic": 56,
+      "pathogenic_annotated": 56,
+      "pct": 100.0
+    },
+    "2": {
+      "labelled": 579,
+      "annotated": 579,
+      "pathogenic": 43,
+      "pathogenic_annotated": 43,
+      "pct": 100.0
+    },
+    "3": {
+      "labelled": 303,
+      "annotated": 303,
+      "pathogenic": 28,
+      "pathogenic_annotated": 28,
+      "pct": 100.0
+    },
+    "4": {
+      "labelled": 175,
+      "annotated": 175,
+      "pathogenic": 19,
+      "pathogenic_annotated": 19,
+      "pct": 100.0
+    },
+    "5": {
+      "labelled": 271,
+      "annotated": 271,
+      "pathogenic": 20,
+      "pathogenic_annotated": 20,
+      "pct": 100.0
+    },
+    "6": {
+      "labelled": 233,
+      "annotated": 233,
+      "pathogenic": 20,
+      "pathogenic_annotated": 20,
+      "pct": 100.0
+    },
+    "7": {
+      "labelled": 298,
+      "annotated": 298,
+      "pathogenic": 21,
+      "pathogenic_annotated": 21,
+      "pct": 100.0
+    },
+    "8": {
+      "labelled": 215,
+      "annotated": 215,
+      "pathogenic": 6,
+      "pathogenic_annotated": 6,
+      "pct": 100.0
+    },
+    "9": {
+      "labelled": 278,
+      "annotated": 278,
+      "pathogenic": 23,
+      "pathogenic_annotated": 23,
+      "pct": 100.0
+    },
+    "10": {
+      "labelled": 220,
+      "annotated": 220,
+      "pathogenic": 18,
+      "pathogenic_annotated": 18,
+      "pct": 100.0
+    },
+    "11": {
+      "labelled": 332,
+      "annotated": 332,
+      "pathogenic": 22,
+      "pathogenic_annotated": 22,
+      "pct": 100.0
+    },
+    "12": {
+      "labelled": 257,
+      "annotated": 257,
+      "pathogenic": 22,
+      "pathogenic_annotated": 22,
+      "pct": 100.0
+    },
+    "13": {
+      "labelled": 113,
+      "annotated": 113,
+      "pathogenic": 14,
+      "pathogenic_annotated": 14,
+      "pct": 100.0
+    },
+    "14": {
+      "labelled": 174,
+      "annotated": 174,
+      "pathogenic": 10,
+      "pathogenic_annotated": 10,
+      "pct": 100.0
+    },
+    "15": {
+      "labelled": 211,
+      "annotated": 211,
+      "pathogenic": 18,
+      "pathogenic_annotated": 18,
+      "pct": 100.0
+    },
+    "16": {
+      "labelled": 317,
+      "annotated": 317,
+      "pathogenic": 28,
+      "pathogenic_annotated": 28,
+      "pct": 100.0
+    },
+    "17": {
+      "labelled": 348,
+      "annotated": 348,
+      "pathogenic": 41,
+      "pathogenic_annotated": 41,
+      "pct": 100.0
+    },
+    "18": {
+      "labelled": 89,
+      "annotated": 89,
+      "pathogenic": 8,
+      "pathogenic_annotated": 8,
+      "pct": 100.0
+    },
+    "19": {
+      "labelled": 304,
+      "annotated": 304,
+      "pathogenic": 15,
+      "pathogenic_annotated": 15,
+      "pct": 100.0
+    },
+    "20": {
+      "labelled": 127,
+      "annotated": 127,
+      "pathogenic": 3,
+      "pathogenic_annotated": 3,
+      "pct": 100.0
+    },
+    "21": {
+      "labelled": 80,
+      "annotated": 80,
+      "pathogenic": 5,
+      "pathogenic_annotated": 5,
+      "pct": 100.0
+    },
+    "22": {
+      "labelled": 125,
+      "annotated": 125,
+      "pathogenic": 10,
+      "pathogenic_annotated": 10,
+      "pct": 100.0
+    },
+    "X": {
+      "labelled": 322,
+      "annotated": 322,
+      "pathogenic": 7,
+      "pathogenic_annotated": 7,
+      "pct": 100.0
+    }
+  },
+  "chromosomes_with_any_annotation": 23,
+  "genes": {
+    "genes_with_labelled_variant": 2486,
+    "genes_with_annotated_labelled_variant": 2486,
+    "genes_with_annotated_positive": 362,
+    "usable_positives": 457,
+    "usable_negatives": 5487,
+    "usable_total": 5944
+  },
+  "missing_data": {
+    "gene / region annotation": {
+      "missing": 0,
+      "pct_of_annotated": 0.0
+    },
+    "VEP consequence": {
+      "missing": 0,
+      "pct_of_annotated": 0.0
+    },
+    "VEP impact": {
+      "missing": 0,
+      "pct_of_annotated": 0.0
+    },
+    "amino acid change": {
+      "missing": 1842,
+      "pct_of_annotated": 31.0
+    },
+    "SIFT prediction": {
+      "missing": 5315,
+      "pct_of_annotated": 89.4
+    },
+    "PolyPhen-2 prediction": {
+      "missing": 5341,
+      "pct_of_annotated": 89.9
+    }
+  },
+  "missing_data_note": "SIFT and PolyPhen-2 apply only to missense substitutions, so high missingness there is expected and is one reason they are excluded from the primary feature set.",
+  "consequence_spectrum": {
+    "synonymous_variant": {
+      "pathogenic": 0,
+      "benign": 2901,
+      "total": 2901
+    },
+    "missense_variant": {
+      "pathogenic": 108,
+      "benign": 815,
+      "total": 923
+    },
+    "intron_variant": {
+      "pathogenic": 0,
+      "benign": 647,
+      "total": 647
+    },
+    "splice_polypyrimidine_tract_variant": {
+      "pathogenic": 1,
+      "benign": 441,
+      "total": 442
+    },
+    "splice_region_variant": {
+      "pathogenic": 4,
+      "benign": 387,
+      "total": 391
+    },
+    "stop_gained": {
+      "pathogenic": 136,
+      "benign": 19,
+      "total": 155
+    },
+    "non_coding_transcript_exon_variant": {
+      "pathogenic": 1,
+      "benign": 130,
+      "total": 131
+    },
+    "frameshift_variant": {
+      "pathogenic": 117,
+      "benign": 6,
+      "total": 123
+    },
+    "3_prime_UTR_variant": {
+      "pathogenic": 1,
+      "benign": 62,
+      "total": 63
+    },
+    "splice_donor_variant": {
+      "pathogenic": 51,
+      "benign": 8,
+      "total": 59
+    },
+    "splice_acceptor_variant": {
+      "pathogenic": 31,
+      "benign": 0,
+      "total": 31
+    },
+    "5_prime_UTR_variant": {
+      "pathogenic": 1,
+      "benign": 21,
+      "total": 22
+    },
+    "splice_donor_region_variant": {
+      "pathogenic": 1,
+      "benign": 17,
+      "total": 18
+    },
+    "stop_lost": {
+      "pathogenic": 0,
+      "benign": 11,
+      "total": 11
+    },
+    "splice_donor_5th_base_variant": {
+      "pathogenic": 0,
+      "benign": 10,
+      "total": 10
+    },
+    "start_lost": {
+      "pathogenic": 4,
+      "benign": 2,
+      "total": 6
+    },
+    "inframe_deletion": {
+      "pathogenic": 1,
+      "benign": 4,
+      "total": 5
+    },
+    "stop_retained_variant": {
+      "pathogenic": 0,
+      "benign": 3,
+      "total": 3
+    },
+    "inframe_insertion": {
+      "pathogenic": 0,
+      "benign": 2,
+      "total": 2
+    },
+    "mature_miRNA_variant": {
+      "pathogenic": 0,
+      "benign": 1,
+      "total": 1
+    }
+  }
+}

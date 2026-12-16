@@ -1,0 +1,53 @@
+[1/4] Reading Ensembl GTF: Homo_sapiens.GRCh38.116.chr.gtf.gz
+      1,000,000 GTF lines (2s)
+      2,000,000 GTF lines (4s)
+      3,000,000 GTF lines (6s)
+      4,000,000 GTF lines (8s)
+      5,000,000 GTF lines (10s)
+      6,000,000 GTF lines (12s)
+      7,000,000 GTF lines (14s)
+      8,000,000 GTF lines (16s)
+      9,000,000 GTF lines (18s)
+      10,000,000 GTF lines (20s)
+      11,000,000 GTF lines (22s)
+      Parsed 11,236,634 feature lines in 23s
+      Genes: 78,696
+[2/4] Building interval structures ...
+      Built in 6s (157,019 gene segments, 407,823 merged exons, 234,715 merged CDS)
+[3/4] Annotating variants ...
+      chr1      1,552,092 variants   (4s)
+      chr2      1,413,883 variants   (8s)
+      chr3      1,147,261 variants   (11s)
+      chr4      1,077,486 variants   (14s)
+      chr5      1,046,254 variants   (17s)
+      chr6        919,941 variants   (20s)
+      chr7        912,891 variants   (22s)
+      chr8        839,373 variants   (24s)
+      chr9        705,882 variants   (26s)
+      chr10       778,145 variants   (29s)
+      chr11       843,589 variants   (31s)
+      chr12       819,381 variants   (33s)
+      chr13       712,616 variants   (35s)
+      chr14       472,690 variants   (37s)
+      chr15       444,441 variants   (38s)
+      chr16       482,214 variants   (39s)
+      chr17       446,571 variants   (41s)
+      chr18       520,975 variants   (42s)
+      chr19       301,693 variants   (43s)
+      chr20       433,450 variants   (44s)
+      chr21       201,757 variants   (45s)
+      chr22       194,032 variants   (46s)
+      chrX        760,728 variants   (48s)
+      chrY         98,653 variants   (48s)
+[4/4] Building indexes and writing summary ...
+      Indexes built in 14s
+
+  Variants annotated : 17,125,998
+  Coding exon (CDS)                 165,637
+  Exonic (UTR or non-coding)        892,629
+  Intronic                        9,840,238
+  Intergenic                      6,227,494
+  Genes with variants: 56,492 of 78,696
+  Database           : 537,460,736 bytes
+
+EXIT=0

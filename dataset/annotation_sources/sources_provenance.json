@@ -1,0 +1,52 @@
+{
+  "recorded_at_utc": "2026-11-11T11:15:58+00:00",
+  "note": "These are EXTERNAL annotation databases, not Indian cohort data. They are used only to look up information about variant positions and alleles; no records from them are merged into the IndiGenomes variant table itself.",
+  "target_assembly": "GRCh38",
+  "sources": {
+    "ensembl_gtf": {
+      "name": "Ensembl Homo sapiens GTF",
+      "release": 116,
+      "assembly": "GRCh38",
+      "provides": [
+        "gene_id",
+        "gene_name",
+        "gene_biotype",
+        "transcript coordinates",
+        "exon coordinates",
+        "CDS coordinates"
+      ],
+      "chromosome_naming": "1..22, X, Y, MT (no 'chr' prefix)",
+      "file_md5_first_1mb": "25fa1e3a4b63cf54dfd22bf048f15d7a",
+      "url": "https://ftp.ensembl.org/pub/release-116/gtf/homo_sapiens/Homo_sapiens.GRCh38.116.chr.gtf.gz",
+      "path": "dataset/annotation_sources/Homo_sapiens.GRCh38.116.chr.gtf.gz",
+      "size_bytes": 141042687,
+      "downloaded": false
+    },
+    "clinvar": {
+      "name": "NCBI ClinVar VCF (GRCh38)",
+      "assembly": "GRCh38",
+      "provides": [
+        "CLNSIG",
+        "CLNREVSTAT",
+        "CLNDN",
+        "CLNVC",
+        "MC",
+        "GENEINFO",
+        "ALLELEID",
+        "variation id"
+      ],
+      "chromosome_naming": "1..22, X, Y, MT (no 'chr' prefix)",
+      "header": {
+        "file_date": "2026-11-08",
+        "source": "ClinVar",
+        "reference": "GRCh38",
+        "id_line": "##ID=<Description=\"ClinVar Variation ID\">"
+      },
+      "file_md5_first_1mb": "d5ecad35b0d934ed7d945c1e44587e2e",
+      "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/clinvar.vcf.gz",
+      "path": "dataset/annotation_sources/clinvar_GRCh38.vcf.gz",
+      "size_bytes": 201585046,
+      "downloaded": false
+    }
+  }
+}

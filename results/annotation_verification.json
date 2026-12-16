@@ -1,0 +1,231 @@
+{
+  "generated_at_utc": "2026-11-11T16:29:47Z",
+  "assembly_check": {
+    "passed": true,
+    "variant_reference": "GCF_000001405.39",
+    "variant_assembly": "GRCh38 (hg38)",
+    "clinvar_reference": "GRCh38",
+    "annotation_assembly": "GRCh38",
+    "ensembl_release": "116",
+    "chromosome_naming_consistent": true
+  },
+  "gene_check": {
+    "checked": 5,
+    "agree": 5,
+    "disagree": 0,
+    "request_failures": 7,
+    "agreement_percent": 100.0,
+    "details": [
+      {
+        "chrom": "6",
+        "pos": 150797457,
+        "our_gene_id": "ENSG00000120278",
+        "our_gene_name": "PLEKHG1",
+        "our_region": 1,
+        "ensembl_gene_ids": [
+          "ENSG00000120278"
+        ],
+        "ensembl_gene_names": [
+          "PLEKHG1"
+        ],
+        "agrees": true
+      },
+      {
+        "chrom": "8",
+        "pos": 50233627,
+        "our_gene_id": "ENSG00000147481",
+        "our_gene_name": "SNTG1",
+        "our_region": 1,
+        "ensembl_gene_ids": [
+          "ENSG00000147481"
+        ],
+        "ensembl_gene_names": [
+          "SNTG1"
+        ],
+        "agrees": true
+      },
+      {
+        "chrom": "10",
+        "pos": 14588006,
+        "our_gene_id": "ENSG00000065809",
+        "our_gene_name": "FAM107B",
+        "our_region": 1,
+        "ensembl_gene_ids": [
+          "ENSG00000065809"
+        ],
+        "ensembl_gene_names": [
+          "FAM107B"
+        ],
+        "agrees": true
+      },
+      {
+        "chrom": "11",
+        "pos": 125708265,
+        "our_gene_id": "ENSG00000297941",
+        "our_gene_name": "",
+        "our_region": 1,
+        "ensembl_gene_ids": [
+          "ENSG00000297941"
+        ],
+        "ensembl_gene_names": [],
+        "agrees": true
+      },
+      {
+        "chrom": "19",
+        "pos": 57806976,
+        "our_gene_id": "ENSG00000178935",
+        "our_gene_name": "ZNF552",
+        "our_region": 1,
+        "ensembl_gene_ids": [
+          "ENSG00000083828",
+          "ENSG00000178935"
+        ],
+        "ensembl_gene_names": [
+          "ZNF552",
+          "ZNF586"
+        ],
+        "agrees": true
+      }
+    ]
+  },
+  "clinvar_check": {
+    "checked": 12,
+    "agree": 12,
+    "disagree": 0,
+    "not_found": 0,
+    "details": [
+      {
+        "chrom": "1",
+        "pos": 226154714,
+        "ref": "G",
+        "alt": "T",
+        "stored_clnsig": "Uncertain_significance",
+        "stored_variation_id": "2330113",
+        "source_clnsig": "Uncertain_significance",
+        "source_variation_id": "2330113",
+        "agrees": true
+      },
+      {
+        "chrom": "2",
+        "pos": 206767446,
+        "ref": "G",
+        "alt": "A",
+        "stored_clnsig": "Likely_benign",
+        "stored_variation_id": "3047344",
+        "source_clnsig": "Likely_benign",
+        "source_variation_id": "3047344",
+        "agrees": true
+      },
+      {
+        "chrom": "4",
+        "pos": 69280999,
+        "ref": "C",
+        "alt": "A",
+        "stored_clnsig": "Uncertain_significance",
+        "stored_variation_id": "4841086",
+        "source_clnsig": "Uncertain_significance",
+        "source_variation_id": "4841086",
+        "agrees": true
+      },
+      {
+        "chrom": "6",
+        "pos": 38915297,
+        "ref": "A",
+        "alt": "G",
+        "stored_clnsig": "Uncertain_significance",
+        "stored_variation_id": "4760123",
+        "source_clnsig": "Uncertain_significance",
+        "source_variation_id": "4760123",
+        "agrees": true
+      },
+      {
+        "chrom": "8",
+        "pos": 19406088,
+        "ref": "C",
+        "alt": "T",
+        "stored_clnsig": "Likely_benign",
+        "stored_variation_id": "4762743",
+        "source_clnsig": "Likely_benign",
+        "source_variation_id": "4762743",
+        "agrees": true
+      },
+      {
+        "chrom": "10",
+        "pos": 34382798,
+        "ref": "G",
+        "alt": "A",
+        "stored_clnsig": "Uncertain_significance",
+        "stored_variation_id": "4829974",
+        "source_clnsig": "Uncertain_significance",
+        "source_variation_id": "4829974",
+        "agrees": true
+      },
+      {
+        "chrom": "11",
+        "pos": 118499374,
+        "ref": "G",
+        "alt": "A",
+        "stored_clnsig": "Likely_benign",
+        "stored_variation_id": "1633121",
+        "source_clnsig": "Likely_benign",
+        "source_variation_id": "1633121",
+        "agrees": true
+      },
+      {
+        "chrom": "14",
+        "pos": 64951012,
+        "ref": "C",
+        "alt": "T",
+        "stored_clnsig": "Uncertain_significance",
+        "stored_variation_id": "4574949",
+        "source_clnsig": "Uncertain_significance",
+        "source_variation_id": "4574949",
+        "agrees": true
+      },
+      {
+        "chrom": "16",
+        "pos": 56336851,
+        "ref": "C",
+        "alt": "T",
+        "stored_clnsig": "Likely_benign",
+        "stored_variation_id": "1084834",
+        "source_clnsig": "Likely_benign",
+        "source_variation_id": "1084834",
+        "agrees": true
+      },
+      {
+        "chrom": "18",
+        "pos": 23749433,
+        "ref": "A",
+        "alt": "G",
+        "stored_clnsig": "Uncertain_significance",
+        "stored_variation_id": "3536917",
+        "source_clnsig": "Uncertain_significance",
+        "source_variation_id": "3536917",
+        "agrees": true
+      },
+      {
+        "chrom": "20",
+        "pos": 45375265,
+        "ref": "C",
+        "alt": "A",
+        "stored_clnsig": "Uncertain_significance",
+        "stored_variation_id": "2592290",
+        "source_clnsig": "Uncertain_significance",
+        "source_variation_id": "2592290",
+        "agrees": true
+      },
+      {
+        "chrom": "X",
+        "pos": 154767046,
+        "ref": "G",
+        "alt": "A",
+        "stored_clnsig": "Likely_benign",
+        "stored_variation_id": "2962589",
+        "source_clnsig": "Likely_benign",
+        "source_variation_id": "2962589",
+        "agrees": true
+      }
+    ]
+  }
+}

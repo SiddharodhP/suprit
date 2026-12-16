@@ -1,0 +1,434 @@
+{
+  "generated_at_utc": "2026-11-11T15:48:32+00:00",
+  "stage": "variant_prioritisation",
+  "engine": {
+    "name": "GenomePredict India prioritisation engine",
+    "version": "1.0",
+    "config_file": "config/prioritization.json",
+    "config_version": "1.1",
+    "disabled_rules": [],
+    "approach": "Ordered rule set; the first matching rule assigns the category. An additive score is computed only where ClinVar or VEP evidence exists, as an ordering aid within a category."
+  },
+  "what_priority_means": {
+    "definition": "Research prioritisation: how much a variant merits further study given the evidence held. It is not pathogenicity, not disease risk and not a clinical classification.",
+    "categories": {
+      "High research priority": "Specific, reviewed evidence marks this variant out for further study - either a reviewed ClinVar assertion of pathogenicity, an unresolved conflict between submitters, or a predicted protein-truncating consequence in a coding gene. This is a research flag, not a clinical finding.",
+      "Moderate research priority": "There is real evidence worth following up, but it is weaker, unreviewed or ambiguous - a missense prediction, an Uncertain-significance assertion, or a coding-region variant that nothing has assessed yet.",
+      "Low research priority": "Evidence exists and points away from further study: a reviewed benign assertion, or a predicted consequence with little expected effect. This is an evidence-based de-prioritisation, not a safety statement.",
+      "Insufficient evidence": "We hold only the variant's position. Nothing has assessed it, so no priority can be assigned. This is the honest default and covers most of the catalogue. It does NOT mean the variant is unimportant."
+    }
+  },
+  "counts": {
+    "variants_evaluated": 18016257,
+    "by_category": {
+      "High research priority": 1215,
+      "Moderate research priority": 160965,
+      "Low research priority": 897665,
+      "Insufficient evidence": 16956412
+    },
+    "by_evidence_tier": {
+      "ClinVar assertion + VEP consequence": 7939,
+      "ClinVar assertion only": 9124,
+      "VEP consequence only": 1827,
+      "Positional annotation only (gene / region)": 17107108,
+      "No annotation (not on the primary assembly)": 890259
+    },
+    "by_rule": {
+      "H1_clinvar_pathogenic_reviewed": 435,
+      "H2_clinvar_conflicting_reviewed": 640,
+      "H3_vep_high_impact": 140,
+      "M1_clinvar_pathogenic_unreviewed": 16,
+      "M2_vep_moderate_impact": 3262,
+      "M3_clinvar_uncertain_significance": 8493,
+      "M4_coding_exon_unassessed": 149092,
+      "L1_clinvar_benign_reviewed": 4849,
+      "L2_vep_low_or_modifier_impact": 846,
+      "L3_utr_or_noncoding_exon": 891940,
+      "M5_clinvar_unusable_in_coding_exon": 102,
+      "L4_clinvar_unusable_in_noncoding_exon": 30,
+      "I4_clinvar_unusable_elsewhere": 77,
+      "I1_positional_evidence_only": 16066076,
+      "I2_no_gene_annotation": 890259,
+      "I3_unclassified": 0
+    },
+    "clinvar_records_available": 17063,
+    "vep_records_available": 9766,
+    "variants_with_a_score": 18890
+  },
+  "region_by_category": {
+    "High research priority": {
+      "Coding exon (CDS)": 1055,
+      "Intronic": 125,
+      "Exonic (UTR or non-coding)": 35
+    },
+    "Moderate research priority": {
+      "Coding exon (CDS)": 160542,
+      "Exonic (UTR or non-coding)": 235,
+      "Intronic": 180,
+      "Intergenic": 8
+    },
+    "Low research priority": {
+      "Exonic (UTR or non-coding)": 892359,
+      "Coding exon (CDS)": 4040,
+      "Intronic": 1266
+    },
+    "Insufficient evidence": {
+      "Intergenic": 6227486,
+      "Intronic": 9838667
+    }
+  },
+  "top_genes_high_priority": [
+    {
+      "gene_name": "BRCA2",
+      "high_priority_variants": 19
+    },
+    {
+      "gene_name": "TTN",
+      "high_priority_variants": 18
+    },
+    {
+      "gene_name": "BRCA1",
+      "high_priority_variants": 15
+    },
+    {
+      "gene_name": "NF1",
+      "high_priority_variants": 11
+    },
+    {
+      "gene_name": "NOTCH1",
+      "high_priority_variants": 9
+    },
+    {
+      "gene_name": "ATM",
+      "high_priority_variants": 9
+    },
+    {
+      "gene_name": "ADGRV1",
+      "high_priority_variants": 8
+    },
+    {
+      "gene_name": "PALB2",
+      "high_priority_variants": 7
+    },
+    {
+      "gene_name": "MUTYH",
+      "high_priority_variants": 6
+    },
+    {
+      "gene_name": "MSH6",
+      "high_priority_variants": 6
+    },
+    {
+      "gene_name": "PKHD1",
+      "high_priority_variants": 6
+    },
+    {
+      "gene_name": "TSC2",
+      "high_priority_variants": 6
+    },
+    {
+      "gene_name": "DYSF",
+      "high_priority_variants": 5
+    },
+    {
+      "gene_name": "DNAH5",
+      "high_priority_variants": 5
+    },
+    {
+      "gene_name": "DSP",
+      "high_priority_variants": 5
+    },
+    {
+      "gene_name": "LAMA2",
+      "high_priority_variants": 5
+    },
+    {
+      "gene_name": "MET",
+      "high_priority_variants": 5
+    },
+    {
+      "gene_name": "CFTR",
+      "high_priority_variants": 5
+    },
+    {
+      "gene_name": "MYO7A",
+      "high_priority_variants": 5
+    },
+    {
+      "gene_name": "KMT2D",
+      "high_priority_variants": 5
+    },
+    {
+      "gene_name": "ATP7B",
+      "high_priority_variants": 5
+    },
+    {
+      "gene_name": "ACADVL",
+      "high_priority_variants": 5
+    },
+    {
+      "gene_name": "BRIP1",
+      "high_priority_variants": 5
+    },
+    {
+      "gene_name": "GAA",
+      "high_priority_variants": 5
+    },
+    {
+      "gene_name": "DMD",
+      "high_priority_variants": 5
+    }
+  ],
+  "score_distribution": {
+    "count": 18890,
+    "min": -18,
+    "p25": 5,
+    "median": 30,
+    "p75": 30,
+    "max": 107,
+    "note": "A relative ordering aid computed from the configured weights. It has no absolute meaning, is not a probability, and is not comparable to any published pathogenicity score."
+  },
+  "rules": [
+    {
+      "id": "H1_clinvar_pathogenic_reviewed",
+      "category": "High research priority",
+      "category_code": 3,
+      "summary": "ClinVar reports a pathogenic or likely pathogenic classification that carries review criteria",
+      "rationale": "A reviewed assertion is the strongest evidence this project holds. Variants other researchers have assessed and classified are the clearest candidates for follow-up study.",
+      "limitation": "A ClinVar classification is a submitted assertion, not proof, and it describes the variant, not any individual. The catalogue contains no genotypes, so nothing here says anyone carries it.",
+      "order": 1
+    },
+    {
+      "id": "H2_clinvar_conflicting_reviewed",
+      "category": "High research priority",
+      "category_code": 3,
+      "summary": "ClinVar submitters disagree about this variant's classification",
+      "rationale": "An unresolved conflict is a strong reason to study a variant further. The disagreement itself is the research signal.",
+      "limitation": "A conflict means submitters disagree. It is not evidence that the variant is pathogenic, and it must not be read that way.",
+      "order": 2
+    },
+    {
+      "id": "H3_vep_high_impact",
+      "category": "High research priority",
+      "category_code": 3,
+      "summary": "VEP predicts a high-impact consequence (stop gained, frameshift, splice site or start lost)",
+      "rationale": "Consequences VEP rates HIGH are predicted to disrupt the protein product, which makes the variant worth examining.",
+      "limitation": "This is a computational prediction about a transcript model. A high-impact consequence does NOT make a variant pathogenic: many fall in genes that tolerate loss of function, or in transcripts that are not used. VEP works from the transcript it annotated, which can differ from the gene this project assigned by positional overlap when genes are nested; VEP's call is used because it is the transcript-aware one. No clinical meaning is implied.",
+      "order": 3
+    },
+    {
+      "id": "M1_clinvar_pathogenic_unreviewed",
+      "category": "Moderate research priority",
+      "category_code": 2,
+      "summary": "ClinVar reports a pathogenic classification, but without review criteria",
+      "rationale": "The assertion exists but carries no stated review criteria, so it is held at Moderate rather than High until better-supported.",
+      "limitation": "An unreviewed assertion is weak evidence. It is recorded here for transparency, not endorsed.",
+      "order": 4
+    },
+    {
+      "id": "M2_vep_moderate_impact",
+      "category": "Moderate research priority",
+      "category_code": 2,
+      "summary": "VEP predicts a moderate-impact consequence, such as a missense change",
+      "rationale": "A missense change alters the protein sequence and may matter, so it merits attention - but far less confidently than a truncating change.",
+      "limitation": "Most missense variants have little or no effect. SIFT and PolyPhen-2 scores shown alongside are computational predictions and are not sufficient on their own to raise the category. As with high-impact consequences, VEP's transcript-aware call is used even where this project's positional gene assignment differs.",
+      "order": 5
+    },
+    {
+      "id": "M3_clinvar_uncertain_significance",
+      "category": "Moderate research priority",
+      "category_code": 2,
+      "summary": "ClinVar records this variant as being of uncertain significance",
+      "rationale": "Someone assessed the variant and could not reach a conclusion. That is exactly the kind of open question research can address.",
+      "limitation": "Uncertain significance means unknown. It leans neither towards nor away from any clinical interpretation.",
+      "order": 6
+    },
+    {
+      "id": "M4_coding_exon_unassessed",
+      "category": "Moderate research priority",
+      "category_code": 2,
+      "summary": "The variant sits in a coding exon but nothing has assessed it",
+      "rationale": "A change inside protein-coding sequence is more likely to be functionally relevant than one outside it, and the absence of any assessment is itself a reason to look.",
+      "limitation": "Position inside a coding exon says nothing about the effect. Many coding variants are synonymous or harmless. This category reflects an evidence gap, not a suspicion.",
+      "order": 7
+    },
+    {
+      "id": "L1_clinvar_benign_reviewed",
+      "category": "Low research priority",
+      "category_code": 1,
+      "summary": "ClinVar reports a benign or likely benign classification with review criteria",
+      "rationale": "The variant has been assessed and found unremarkable, so it is de-prioritised for further study.",
+      "limitation": "This is a de-prioritisation for research purposes based on others' assertions. It is not a safety claim about the variant.",
+      "order": 8
+    },
+    {
+      "id": "L2_vep_low_or_modifier_impact",
+      "category": "Low research priority",
+      "category_code": 1,
+      "summary": "VEP predicts a low or modifier consequence",
+      "rationale": "Synonymous changes and variants outside functional elements are predicted to have little effect, so they rank below coding changes.",
+      "limitation": "A MODIFIER rating often means VEP had nothing specific to say, particularly for non-coding variants. Regulatory effects are not captured here.",
+      "order": 9
+    },
+    {
+      "id": "L3_utr_or_noncoding_exon",
+      "category": "Low research priority",
+      "category_code": 1,
+      "summary": "The variant sits in a UTR or in an exon of a non-coding gene",
+      "rationale": "Exonic but non-coding positions can matter for regulation and stability, so they rank above intronic and intergenic positions, but below coding sequence.",
+      "limitation": "No functional assessment was made. This ordering reflects genomic context only.",
+      "order": 10
+    },
+    {
+      "id": "M5_clinvar_unusable_in_coding_exon",
+      "category": "Moderate research priority",
+      "category_code": 2,
+      "summary": "A ClinVar record exists but gives no usable classification, and the variant is in a coding exon",
+      "rationale": "The assertion is either not about pathogenicity (for example a drug response record) or falls below the configured review threshold, so it cannot drive the category. The variant is treated as an unassessed coding-exon change, which is worth a look.",
+      "limitation": "The ClinVar record is shown alongside, but it carries no weight in this category. Position inside coding sequence says nothing about effect.",
+      "order": 11
+    },
+    {
+      "id": "L4_clinvar_unusable_in_noncoding_exon",
+      "category": "Low research priority",
+      "category_code": 1,
+      "summary": "A ClinVar record exists but gives no usable classification, and the variant is in a UTR or non-coding exon",
+      "rationale": "As above, but the position carries less expected functional weight, so it ranks lower.",
+      "limitation": "The ClinVar record is displayed but did not determine this category.",
+      "order": 12
+    },
+    {
+      "id": "I4_clinvar_unusable_elsewhere",
+      "category": "Insufficient evidence",
+      "category_code": 0,
+      "summary": "A ClinVar record exists but gives no usable classification, and the variant is intronic, intergenic or unannotated",
+      "rationale": "Neither the record nor the position supports a priority judgement.",
+      "limitation": "A ClinVar record being present is not itself evidence of anything about pathogenicity.",
+      "order": 13
+    },
+    {
+      "id": "I1_positional_evidence_only",
+      "category": "Insufficient evidence",
+      "category_code": 0,
+      "summary": "Only the variant's genomic position is known; nothing has assessed it",
+      "rationale": "Intronic and intergenic variants with no ClinVar record and no VEP result carry no evidence on which a priority could honestly be based.",
+      "limitation": "This is the most common outcome and is the honest one. It does NOT mean the variant is unimportant - regulatory and intronic variants can matter, and this project simply has no evidence either way.",
+      "order": 14
+    },
+    {
+      "id": "I2_no_gene_annotation",
+      "category": "Insufficient evidence",
+      "category_code": 0,
+      "summary": "The variant is not on the primary assembly, so no annotation exists",
+      "rationale": "Records on alt, random, unplaced and HLA contigs have UCSC-style names with no counterpart in the Ensembl annotation, so no evidence was gathered for them.",
+      "limitation": "These variants are unevaluated, not evaluated and dismissed.",
+      "order": 15
+    },
+    {
+      "id": "I3_unclassified",
+      "category": "Insufficient evidence",
+      "category_code": 0,
+      "summary": "The available evidence did not match any configured rule",
+      "rationale": "A catch-all so that every variant receives an explicit, recorded outcome and nothing is silently dropped.",
+      "limitation": "If variants land here in quantity, the rule set needs extending; the count is reported in the summary so this is visible.",
+      "order": 16
+    }
+  ],
+  "config_used": {
+    "_comment": [
+      "GenomePredict India - Phase 4 prioritisation configuration.",
+      "Every threshold and weight the engine uses is in this file, so the rules can be",
+      "changed and the pipeline re-run without editing any code. Re-run with:",
+      "    python -I src/prioritization/run_prioritization.py",
+      "",
+      "IMPORTANT: these settings control RESEARCH PRIORITISATION only. They do not",
+      "estimate pathogenicity, disease risk or any clinical property."
+    ],
+    "version": "1.1",
+    "thresholds": {
+      "_comment": "Minimum ClinVar review level before an assertion is allowed to drive a High or Low category. ClinVar stars: 0 = no assertion criteria, 1 = single submitter with criteria, 2 = multiple submitters no conflicts, 3 = expert panel, 4 = practice guideline.",
+      "min_review_stars_for_high": 1,
+      "min_review_stars_for_low": 1,
+      "min_review_stars_for_moderate": 0
+    },
+    "score": {
+      "_comment": [
+        "A transparent additive score, computed ONLY for variants that carry ClinVar or",
+        "VEP evidence. It is an ordering aid inside a category. It is NOT a probability,",
+        "NOT a pathogenicity estimate and has no absolute meaning. Every component that",
+        "contributed to a variant's score is recorded so the total can be reconstructed."
+      ],
+      "enabled": true,
+      "clinvar_class": {
+        "pathogenic": 40,
+        "conflicting": 25,
+        "uncertain": 15,
+        "benign": -20,
+        "other": 0
+      },
+      "per_review_star": 5,
+      "vep_impact": {
+        "HIGH": 35,
+        "MODERATE": 18,
+        "LOW": 5,
+        "MODIFIER": 0
+      },
+      "sift": {
+        "deleterious": 6,
+        "deleterious_low_confidence": 3,
+        "tolerated": -3,
+        "tolerated_low_confidence": -1
+      },
+      "polyphen": {
+        "probably_damaging": 6,
+        "possibly_damaging": 3,
+        "benign": -3,
+        "unknown": 0
+      },
+      "context": {
+        "protein_coding_gene": 5,
+        "region_cds": 5,
+        "region_exonic_noncoding_or_utr": 2,
+        "region_intronic": 0,
+        "region_intergenic": 0
+      }
+    },
+    "rules_enabled": {
+      "_comment": "Set any rule to false to switch it off. Rules are evaluated in the order listed in engine.py and the first match assigns the category.",
+      "H1_clinvar_pathogenic_reviewed": true,
+      "H2_clinvar_conflicting_reviewed": true,
+      "H3_vep_high_impact": true,
+      "M1_clinvar_pathogenic_unreviewed": true,
+      "M2_vep_moderate_impact": true,
+      "M3_clinvar_uncertain_significance": true,
+      "M4_coding_exon_unassessed": true,
+      "L1_clinvar_benign_reviewed": true,
+      "L2_vep_low_or_modifier_impact": true,
+      "L3_utr_or_noncoding_exon": true,
+      "M5_clinvar_unusable_in_coding_exon": true,
+      "L4_clinvar_unusable_in_noncoding_exon": true,
+      "I4_clinvar_unusable_elsewhere": true,
+      "I1_positional_evidence_only": true,
+      "I2_no_gene_annotation": true,
+      "I3_unclassified": true
+    }
+  },
+  "outputs": {
+    "database": "dataset/processed/prioritization.db",
+    "database_size_bytes": 524881920,
+    "export_csv": "results/prioritized_variants.csv",
+    "export_rows": 18890,
+    "export_rule": "Every variant with ClinVar or VEP evidence (evidence tier 2 and above). Variants with only positional annotation are not exported because there is nothing to report about them beyond their location."
+  },
+  "limitations": [
+    "Priority is research prioritisation, not pathogenicity. A High category means the variant warrants a closer look, nothing more.",
+    "Most of the catalogue falls into Insufficient evidence, which is the honest outcome: no ClinVar record and no VEP result means no basis for a judgement.",
+    "The rules depend on evidence that covers a small fraction of the catalogue - ClinVar matched 17,063 variants and VEP covered a documented subset.",
+    "ClinVar classifications are submitted assertions carrying a review level, not experimental proof.",
+    "SIFT and PolyPhen-2 contributions to the score are computational predictions.",
+    "A high-impact VEP consequence is not evidence of pathogenicity; many occur in genes tolerant of loss of function.",
+    "The score's weights are a documented, configurable judgement, not a calibrated or externally validated model.",
+    "Nothing here describes any individual: the source dataset holds no genotypes.",
+    "This system has not been clinically validated and must not be used for diagnosis or any clinical decision."
+  ]
+}

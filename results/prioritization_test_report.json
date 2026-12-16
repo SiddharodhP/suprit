@@ -1,0 +1,20 @@
+{
+  "generated_at_utc": "2026-12-07T08:23:01+00:00",
+  "tests_run": 43,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 1,
+  "passed": 42,
+  "query_timings_seconds": {
+    "category page": 0.003,
+    "top by score": 0.001,
+    "category count": 0.012
+  },
+  "failure_details": [],
+  "skipped_details": [
+    {
+      "test": "setUpClass (__main__.TestAPI)",
+      "reason": "pass --api to test the running server"
+    }
+  ]
+}

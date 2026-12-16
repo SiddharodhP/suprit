@@ -1,0 +1,70 @@
+{
+  "generated_at_utc": "2026-11-11T11:42:44+00:00",
+  "stage": "vep_annotation",
+  "source": {
+    "tool": "Ensembl Variant Effect Predictor (VEP)",
+    "access": "public Ensembl REST API",
+    "endpoint": "https://rest.ensembl.org/vep/human/region?content-type=application/json&sift=b&polyphen=b&canonical=1&numbers=1",
+    "ensembl_rest_release": 116,
+    "assembly": "GRCh38",
+    "evidence_type": "computational annotation against Ensembl transcripts; SIFT and PolyPhen-2 values are computational PREDICTIONS"
+  },
+  "subset": {
+    "clinvar_matched_variants": 3000,
+    "clinvar_cap": 3000,
+    "coding_exon_variants_total": 165637,
+    "coding_exon_sampling_step": 82,
+    "coding_exon_variants_sampled": 1970,
+    "selection_rule": "All ClinVar-matched variants (capped), plus every Nth coding-exon variant ordered by variant id, where N makes the sample the requested size. Deterministic: the same subset is selected on every run.",
+    "variants_requested": 4970,
+    "variants_annotated": 4970,
+    "failed_chunks": 0,
+    "coverage_note": "VEP results cover this subset only. A variant without a VEP record here was simply not submitted; that is not a statement about its effect."
+  },
+  "most_severe_consequence_distribution": {
+    "missense_variant": 3096,
+    "synonymous_variant": 1097,
+    "intron_variant": 144,
+    "frameshift_variant": 130,
+    "stop_gained": 108,
+    "splice_polypyrimidine_tract_variant": 104,
+    "splice_region_variant": 95,
+    "inframe_deletion": 35,
+    "3_prime_UTR_variant": 28,
+    "non_coding_transcript_exon_variant": 24,
+    "splice_donor_region_variant": 24,
+    "splice_donor_variant": 21,
+    "5_prime_UTR_variant": 13,
+    "splice_acceptor_variant": 12,
+    "inframe_insertion": 11,
+    "splice_donor_5th_base_variant": 10,
+    "stop_lost": 8,
+    "start_lost": 7,
+    "protein_altering_variant": 3
+  },
+  "impact_distribution": {
+    "MODERATE": 2893,
+    "LOW": 1365,
+    "MODIFIER": 500,
+    "HIGH": 212
+  },
+  "sift_prediction_distribution": {
+    "tolerated": 935,
+    "deleterious": 920,
+    "deleterious_low_confidence": 567,
+    "tolerated_low_confidence": 278
+  },
+  "polyphen_prediction_distribution": {
+    "benign": 1403,
+    "probably_damaging": 656,
+    "possibly_damaging": 465,
+    "unknown": 94
+  },
+  "limitations": [
+    "VEP consequence terms describe the predicted effect on a transcript model. They are not measurements and not clinical findings.",
+    "SIFT and PolyPhen-2 are computational predictors. A 'deleterious' or 'probably damaging' score is a prediction, not evidence of disease.",
+    "One transcript consequence is stored per variant (canonical where Ensembl marks one, otherwise the most severe). The number of transcripts VEP reported is stored alongside so this is visible.",
+    "Only a documented subset was submitted; absence of a VEP record here means the variant was not submitted, nothing more.",
+    "Results reflect the Ensembl release current at the time of the run, which is recorded in the provenance."
+  ]
+}

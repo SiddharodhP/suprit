@@ -1,0 +1,161 @@
+[1/4] Reading Ensembl GTF: Homo_sapiens.GRCh38.116.chr.gtf.gz
+      1,000,000 GTF lines (2s)
+      2,000,000 GTF lines (3s)
+      3,000,000 GTF lines (6s)
+      4,000,000 GTF lines (9s)
+      5,000,000 GTF lines (12s)
+      6,000,000 GTF lines (15s)
+      7,000,000 GTF lines (18s)
+      8,000,000 GTF lines (22s)
+      9,000,000 GTF lines (25s)
+      10,000,000 GTF lines (29s)
+      11,000,000 GTF lines (33s)
+      Parsed 11,236,634 feature lines in 33s
+      Genes: 78,696
+[2/4] Building interval structures ...
+      Built in 10s (157,019 gene segments, 407,823 merged exons, 234,715 merged CDS)
+[3/4] Annotating variants ...
+      chr1      1,552,092 variants   (11s)
+      chr2      1,413,883 variants   (19s)
+      chr3      1,147,261 variants   (25s)
+      chr4      1,077,486 variants   (33s)
+      chr5      1,046,254 variants   (40s)
+      chr6        919,941 variants   (45s)
+      chr7        912,891 variants   (50s)
+      chr8        839,373 variants   (55s)
+      chr9        705,882 variants   (59s)
+      chr10       778,145 variants   (64s)
+      chr11       843,589 variants   (70s)
+      chr12       819,381 variants   (75s)
+      chr13       712,616 variants   (80s)
+      chr14       472,690 variants   (82s)
+      chr15       444,441 variants   (85s)
+      chr16       482,214 variants   (87s)
+      chr17       446,571 variants   (90s)
+      chr18       520,975 variants   (93s)
+      chr19       301,693 variants   (94s)
+      chr20       433,450 variants   (97s)
+      chr21       201,757 variants   (98s)
+      chr22       194,032 variants   (99s)
+      chrX        760,728 variants   (104s)
+      chrY         98,653 variants   (105s)
+[4/4] Building indexes and writing summary ...
+      Indexes built in 35s
+
+  Variants annotated : 17,125,998
+  Coding exon (CDS)                 165,637
+  Exonic (UTR or non-coding)        892,629
+  Intronic                        9,840,238
+  Intergenic                      6,227,494
+  Genes with variants: 56,492 of 78,696
+  Database           : 537,460,736 bytes
+
+[1/4] Reading ClinVar VCF ...
+      500,000 ClinVar alleles (13s)
+      1,000,000 ClinVar alleles (28s)
+      1,500,000 ClinVar alleles (43s)
+      2,000,000 ClinVar alleles (59s)
+      2,500,000 ClinVar alleles (74s)
+      3,000,000 ClinVar alleles (92s)
+      3,500,000 ClinVar alleles (109s)
+      4,000,000 ClinVar alleles (168s)
+      4,500,000 ClinVar alleles (183s)
+      4,619,195 ClinVar alleles loaded in 187s
+[2/4] Indexing ClinVar records ...
+      Indexed in 16s
+[3/4] Matching against the IndiGenomes variant table ...
+      Exact allele matches: 17,063 (47s)
+      Positions matching on coordinate but not allele: 13,319 (15s)
+[4/4] Scoring review status and writing summary ...
+
+  ClinVar alleles read : 4,619,195
+  Exact matches        : 17,063 (0.0947% of the catalogue)
+  Coordinate-only      : 13,319
+  Top classifications  :
+      Uncertain significance                          10,228
+      Likely benign                                    5,186
+      Conflicting classifications of pathogenicity       640
+      Not provided                                       224
+      Pathogenic                                         172
+      Likely pathogenic                                  168
+      Benign                                             159
+      Benign/Likely benign                               142
+
+[1/4] Selecting the subset to annotate ...
+      4,970 variants selected (3,000 ClinVar-matched, 1,970 coding-exon sample)
+[2/4] Fetching variant coordinates ...
+      4,970 coordinates resolved
+[3/4] Querying the Ensembl VEP REST API ...
+      Ensembl REST release 116
+      200 / 4,970 (33s, 200 annotated)
+      400 / 4,970 (67s, 400 annotated)
+      600 / 4,970 (98s, 600 annotated)
+      800 / 4,970 (123s, 800 annotated)
+      1,000 / 4,970 (152s, 1,000 annotated)
+      1,200 / 4,970 (195s, 1,200 annotated)
+      1,400 / 4,970 (226s, 1,400 annotated)
+      1,600 / 4,970 (258s, 1,600 annotated)
+      1,800 / 4,970 (292s, 1,800 annotated)
+      server error 503, retrying
+      2,000 / 4,970 (357s, 2,000 annotated)
+      2,200 / 4,970 (390s, 2,200 annotated)
+      2,400 / 4,970 (407s, 2,400 annotated)
+      2,600 / 4,970 (451s, 2,600 annotated)
+      2,800 / 4,970 (505s, 2,800 annotated)
+      3,000 / 4,970 (534s, 3,000 annotated)
+      3,200 / 4,970 (575s, 3,200 annotated)
+      3,400 / 4,970 (623s, 3,400 annotated)
+      3,600 / 4,970 (693s, 3,600 annotated)
+      3,800 / 4,970 (754s, 3,800 annotated)
+      4,000 / 4,970 (810s, 4,000 annotated)
+      4,200 / 4,970 (873s, 4,200 annotated)
+      4,400 / 4,970 (954s, 4,400 annotated)
+      4,600 / 4,970 (1,021s, 4,600 annotated)
+      4,800 / 4,970 (1,068s, 4,800 annotated)
+      4,970 / 4,970 (1,120s, 4,970 annotated)
+[4/4] Writing summary ...
+
+  Submitted : 4,970
+  Annotated : 4,970
+  Failed chunks: 0
+  Top consequences:
+      missense_variant                           3,096
+      synonymous_variant                         1,097
+      intron_variant                               144
+      frameshift_variant                           130
+      stop_gained                                  108
+      splice_polypyrimidine_tract_variant          104
+      splice_region_variant                         95
+      inframe_deletion                              35
+      3_prime_UTR_variant                           28
+      non_coding_transcript_exon_variant            24
+
+
+  Skipping: Download annotation sources
+
+======================================================================
+  Gene and genomic region assignment
+  annotate_genes.py
+======================================================================
+
+  Stage complete in 184s
+
+======================================================================
+  ClinVar clinical assertions
+  annotate_clinvar.py
+======================================================================
+
+  Stage complete in 286s
+
+======================================================================
+  Ensembl VEP consequences (subset)
+  annotate_vep.py
+======================================================================
+
+  Stage complete in 1,125s
+
+======================================================================
+  Annotation pipeline finished in 1,595s
+  Start the website with:  python run.py
+======================================================================
+EXIT=0

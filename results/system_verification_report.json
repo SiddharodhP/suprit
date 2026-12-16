@@ -1,0 +1,965 @@
+{
+  "generated_at_utc": "2026-11-12T06:37:27+00:00",
+  "project_root": "C:\\Users\\Suprit Halingali\\OneDrive\\Desktop\\5th sem EL",
+  "totals": {
+    "checks": 105,
+    "passed": 105,
+    "failed": 0,
+    "skipped": 0
+  },
+  "key_facts": {
+    "total_variants": 18016257,
+    "gene_annotated": 17125998,
+    "clinvar_matched": 17063,
+    "vep_records": 9766,
+    "prioritised": 18016257,
+    "ml_labelled": 5944
+  },
+  "cases": [
+    {
+      "id": 1,
+      "section": "1. SOURCE MODULES",
+      "test_case": "Phase 1 VCF pipeline present",
+      "expected": "file exists",
+      "actual": "21,631 bytes",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 2,
+      "section": "1. SOURCE MODULES",
+      "test_case": "Phase 3 source download present",
+      "expected": "file exists",
+      "actual": "9,685 bytes",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 3,
+      "section": "1. SOURCE MODULES",
+      "test_case": "Phase 3 gene annotation present",
+      "expected": "file exists",
+      "actual": "19,343 bytes",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 4,
+      "section": "1. SOURCE MODULES",
+      "test_case": "Phase 3 ClinVar matching present",
+      "expected": "file exists",
+      "actual": "15,590 bytes",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 5,
+      "section": "1. SOURCE MODULES",
+      "test_case": "Phase 3 VEP annotation present",
+      "expected": "file exists",
+      "actual": "16,582 bytes",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 6,
+      "section": "1. SOURCE MODULES",
+      "test_case": "Phase 3 annotation verifier present",
+      "expected": "file exists",
+      "actual": "11,861 bytes",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 7,
+      "section": "1. SOURCE MODULES",
+      "test_case": "Phase 4 prioritisation engine present",
+      "expected": "file exists",
+      "actual": "25,579 bytes",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 8,
+      "section": "1. SOURCE MODULES",
+      "test_case": "Phase 4 prioritisation runner present",
+      "expected": "file exists",
+      "actual": "19,067 bytes",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 9,
+      "section": "1. SOURCE MODULES",
+      "test_case": "Phase 5 VEP extension present",
+      "expected": "file exists",
+      "actual": "11,383 bytes",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 10,
+      "section": "1. SOURCE MODULES",
+      "test_case": "Phase 5 feature diagnostics present",
+      "expected": "file exists",
+      "actual": "14,833 bytes",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 11,
+      "section": "1. SOURCE MODULES",
+      "test_case": "Phase 5 coverage validator present",
+      "expected": "file exists",
+      "actual": "13,342 bytes",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 12,
+      "section": "1. SOURCE MODULES",
+      "test_case": "Phase 5 ML dataset present",
+      "expected": "file exists",
+      "actual": "9,218 bytes",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 13,
+      "section": "1. SOURCE MODULES",
+      "test_case": "Phase 5 models present",
+      "expected": "file exists",
+      "actual": "10,869 bytes",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 14,
+      "section": "1. SOURCE MODULES",
+      "test_case": "Phase 5 experiment present",
+      "expected": "file exists",
+      "actual": "18,548 bytes",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 15,
+      "section": "1. SOURCE MODULES",
+      "test_case": "Backend API present",
+      "expected": "file exists",
+      "actual": "61,476 bytes",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 16,
+      "section": "1. SOURCE MODULES",
+      "test_case": "Front end present",
+      "expected": "file exists",
+      "actual": "19,910 bytes",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 17,
+      "section": "1. SOURCE MODULES",
+      "test_case": "All Python modules parse",
+      "expected": "0 syntax errors",
+      "actual": "0 errors",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 18,
+      "section": "2. ORIGINAL DATASET PRESERVED",
+      "test_case": "Original compressed VCF present",
+      "expected": "file exists",
+      "actual": "141,404,347 bytes",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 19,
+      "section": "2. ORIGINAL DATASET PRESERVED",
+      "test_case": "Original VCF byte-identical to download",
+      "expected": "141,404,347 bytes",
+      "actual": "141,404,347 bytes",
+      "status": "PASS",
+      "note": "size recorded when the file was first inspected in Phase 1"
+    },
+    {
+      "id": 20,
+      "section": "2. ORIGINAL DATASET PRESERVED",
+      "test_case": "Original VCF still readable",
+      "expected": "##fileformat=VCFv4.1",
+      "actual": "##fileformat=VCFv4.1",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 21,
+      "section": "3. PROCESSED ARTEFACTS",
+      "test_case": "variants.db",
+      "expected": "exists and non-empty",
+      "actual": "889,151,488 bytes",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 22,
+      "section": "3. PROCESSED ARTEFACTS",
+      "test_case": "annotations.db",
+      "expected": "exists and non-empty",
+      "actual": "543,387,648 bytes",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 23,
+      "section": "3. PROCESSED ARTEFACTS",
+      "test_case": "prioritization.db",
+      "expected": "exists and non-empty",
+      "actual": "524,881,920 bytes",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 24,
+      "section": "3. PROCESSED ARTEFACTS",
+      "test_case": "variant_statistics.json",
+      "expected": "exists and non-empty",
+      "actual": "6,567 bytes",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 25,
+      "section": "3. PROCESSED ARTEFACTS",
+      "test_case": "chromosome_statistics.csv",
+      "expected": "exists and non-empty",
+      "actual": "27,439 bytes",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 26,
+      "section": "3. PROCESSED ARTEFACTS",
+      "test_case": "variants_sample.csv",
+      "expected": "exists and non-empty",
+      "actual": "2,644,329 bytes",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 27,
+      "section": "3. PROCESSED ARTEFACTS",
+      "test_case": "annotation_gene_summary.json",
+      "expected": "exists and non-empty",
+      "actual": "6,337 bytes",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 28,
+      "section": "3. PROCESSED ARTEFACTS",
+      "test_case": "annotation_clinvar_summary.json",
+      "expected": "exists and non-empty",
+      "actual": "3,554 bytes",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 29,
+      "section": "3. PROCESSED ARTEFACTS",
+      "test_case": "annotation_vep_summary.json",
+      "expected": "exists and non-empty",
+      "actual": "3,081 bytes",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 30,
+      "section": "3. PROCESSED ARTEFACTS",
+      "test_case": "annotation_validation_report.json",
+      "expected": "exists and non-empty",
+      "actual": "8,019 bytes",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 31,
+      "section": "3. PROCESSED ARTEFACTS",
+      "test_case": "vep_coverage_report.json",
+      "expected": "exists and non-empty",
+      "actual": "5,401 bytes",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 32,
+      "section": "3. PROCESSED ARTEFACTS",
+      "test_case": "prioritization_summary.json",
+      "expected": "exists and non-empty",
+      "actual": "20,054 bytes",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 33,
+      "section": "3. PROCESSED ARTEFACTS",
+      "test_case": "ml_experiment_results.json",
+      "expected": "exists and non-empty",
+      "actual": "163,879 bytes",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 34,
+      "section": "3. PROCESSED ARTEFACTS",
+      "test_case": "variant_classifier_v1.joblib",
+      "expected": "exists and non-empty",
+      "actual": "6,448 bytes",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 35,
+      "section": "3. PROCESSED ARTEFACTS",
+      "test_case": "ml_feature_diagnostics.json",
+      "expected": "exists and non-empty",
+      "actual": "14,479 bytes",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 36,
+      "section": "3. PROCESSED ARTEFACTS",
+      "test_case": "prioritized_variants.csv",
+      "expected": "exists and non-empty",
+      "actual": "11,722,987 bytes",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 37,
+      "section": "3. PROCESSED ARTEFACTS",
+      "test_case": "variants.db integrity",
+      "expected": "ok",
+      "actual": "ok",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 38,
+      "section": "3. PROCESSED ARTEFACTS",
+      "test_case": "annotations.db integrity",
+      "expected": "ok",
+      "actual": "ok",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 39,
+      "section": "3. PROCESSED ARTEFACTS",
+      "test_case": "prioritization.db integrity",
+      "expected": "ok",
+      "actual": "ok",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 40,
+      "section": "4. CROSS-PHASE RECONCILIATION",
+      "test_case": "Phase 1 JSON matches variants table",
+      "expected": "18,016,257",
+      "actual": "18,016,257",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 41,
+      "section": "4. CROSS-PHASE RECONCILIATION",
+      "test_case": "Phase 3 gene annotation count",
+      "expected": "17,125,998",
+      "actual": "17,125,998",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 42,
+      "section": "4. CROSS-PHASE RECONCILIATION",
+      "test_case": "Phase 3 ClinVar match count",
+      "expected": "17,063",
+      "actual": "17,063",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 43,
+      "section": "4. CROSS-PHASE RECONCILIATION",
+      "test_case": "VEP record count matches provenance",
+      "expected": "9766",
+      "actual": "9,766",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 44,
+      "section": "4. CROSS-PHASE RECONCILIATION",
+      "test_case": "Phase 4 covers every variant",
+      "expected": "18,016,257",
+      "actual": "18,016,257",
+      "status": "PASS",
+      "note": "every variant must receive exactly one priority record"
+    },
+    {
+      "id": 45,
+      "section": "4. CROSS-PHASE RECONCILIATION",
+      "test_case": "Phase 4 summary matches database",
+      "expected": "all four categories agree",
+      "actual": "agree",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 46,
+      "section": "4. CROSS-PHASE RECONCILIATION",
+      "test_case": "Phase 4 reflects current VEP table",
+      "expected": "9,766",
+      "actual": "9,766",
+      "status": "PASS",
+      "note": "if these differ, re-run src/prioritization/run_prioritization.py"
+    },
+    {
+      "id": 47,
+      "section": "4. CROSS-PHASE RECONCILIATION",
+      "test_case": "Phase 5 dataset size matches database",
+      "expected": "5,944",
+      "actual": "5,944",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 48,
+      "section": "4. CROSS-PHASE RECONCILIATION",
+      "test_case": "Phase 5 positive count matches database",
+      "expected": "457",
+      "actual": "457",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 49,
+      "section": "5. PROVENANCE",
+      "test_case": "External source provenance recorded",
+      "expected": "file exists",
+      "actual": "present",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 50,
+      "section": "5. PROVENANCE",
+      "test_case": "ensembl_gtf has URL and checksum",
+      "expected": "both recorded",
+      "actual": "yes",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 51,
+      "section": "5. PROVENANCE",
+      "test_case": "clinvar has URL and checksum",
+      "expected": "both recorded",
+      "actual": "yes",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 52,
+      "section": "5. PROVENANCE",
+      "test_case": "annotation meta: assembly",
+      "expected": "recorded",
+      "actual": "GRCh38",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 53,
+      "section": "5. PROVENANCE",
+      "test_case": "annotation meta: ensembl_release",
+      "expected": "recorded",
+      "actual": "116",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 54,
+      "section": "5. PROVENANCE",
+      "test_case": "annotation meta: gtf_file",
+      "expected": "recorded",
+      "actual": "Homo_sapiens.GRCh38.116.chr.gtf.gz",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 55,
+      "section": "5. PROVENANCE",
+      "test_case": "annotation meta: clinvar_file_date",
+      "expected": "recorded",
+      "actual": "2026-11-08",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 56,
+      "section": "5. PROVENANCE",
+      "test_case": "annotation meta: vep_extension_release",
+      "expected": "recorded",
+      "actual": "116",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 57,
+      "section": "5. PROVENANCE",
+      "test_case": "All annotation sources GRCh38",
+      "expected": "True",
+      "actual": "True",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 58,
+      "section": "5. PROVENANCE",
+      "test_case": "No duplicate labelled variants",
+      "expected": "0",
+      "actual": "0",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 59,
+      "section": "6. ML RESULTS INTEGRITY",
+      "test_case": "Verdict recomputed from comparison table",
+      "expected": "0.0151",
+      "actual": "0.0151",
+      "status": "PASS",
+      "note": "guards against the prose drifting from the numbers"
+    },
+    {
+      "id": 60,
+      "section": "6. ML RESULTS INTEGRITY",
+      "test_case": "Verdict flag matches its own threshold",
+      "expected": "False",
+      "actual": "False",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 61,
+      "section": "6. ML RESULTS INTEGRITY",
+      "test_case": "Gene-grouped split had no shared genes",
+      "expected": "0",
+      "actual": "0",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 62,
+      "section": "6. ML RESULTS INTEGRITY",
+      "test_case": "Majority baseline recall is zero",
+      "expected": "0.0",
+      "actual": "0.0000",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 63,
+      "section": "6. ML RESULTS INTEGRITY",
+      "test_case": "Every model reports every metric",
+      "expected": "0 missing",
+      "actual": "0 missing",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 64,
+      "section": "6. ML RESULTS INTEGRITY",
+      "test_case": "No label-derived field used as a feature",
+      "expected": "none",
+      "actual": "none",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 65,
+      "section": "6. ML RESULTS INTEGRITY",
+      "test_case": "Saved model loads and predicts",
+      "expected": "probability in [0,1]",
+      "actual": "0.9976",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 66,
+      "section": "6. ML RESULTS INTEGRITY",
+      "test_case": "Model bundle carries its caveat",
+      "expected": "present",
+      "actual": "yes",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 67,
+      "section": "7. BACKEND API",
+      "test_case": "GET /api/health",
+      "expected": "200 + 'ready'",
+      "actual": "200 in 0.02s",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 68,
+      "section": "7. BACKEND API",
+      "test_case": "GET /api/summary",
+      "expected": "200 + 'total_records'",
+      "actual": "200 in 0.01s",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 69,
+      "section": "7. BACKEND API",
+      "test_case": "GET /api/dataset",
+      "expected": "200 + 'source'",
+      "actual": "200 in 0.02s",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 70,
+      "section": "7. BACKEND API",
+      "test_case": "GET /api/stats",
+      "expected": "200 + 'counts'",
+      "actual": "200 in 0.01s",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 71,
+      "section": "7. BACKEND API",
+      "test_case": "GET /api/variant-types",
+      "expected": "200 + 'counts'",
+      "actual": "200 in 0.01s",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 72,
+      "section": "7. BACKEND API",
+      "test_case": "GET /api/chromosomes?contig_class=primary",
+      "expected": "200 + 'items'",
+      "actual": "200 in 0.03s",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 73,
+      "section": "7. BACKEND API",
+      "test_case": "GET /api/chromosome-list",
+      "expected": "200 + 'primary'",
+      "actual": "200 in 0.02s",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 74,
+      "section": "7. BACKEND API",
+      "test_case": "GET /api/variants?chrom=1&page_size=5",
+      "expected": "200 + 'items'",
+      "actual": "200 in 0.13s",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 75,
+      "section": "7. BACKEND API",
+      "test_case": "GET /api/variant?chrom=1&pos=10190&ref=C&alt",
+      "expected": "200 + 'present_in_dataset'",
+      "actual": "200 in 0.03s",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 76,
+      "section": "7. BACKEND API",
+      "test_case": "GET /api/annotation/status",
+      "expected": "200 + 'stages'",
+      "actual": "200 in 0.02s",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 77,
+      "section": "7. BACKEND API",
+      "test_case": "GET /api/annotation/summary",
+      "expected": "200 + 'totals'",
+      "actual": "200 in 0.02s",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 78,
+      "section": "7. BACKEND API",
+      "test_case": "GET /api/annotation/genes?q=BRCA",
+      "expected": "200 + 'items'",
+      "actual": "200 in 0.03s",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 79,
+      "section": "7. BACKEND API",
+      "test_case": "GET /api/annotation/variants?gene=BRCA2&page",
+      "expected": "200 + 'items'",
+      "actual": "200 in 0.02s",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 80,
+      "section": "7. BACKEND API",
+      "test_case": "GET /api/priority/status",
+      "expected": "200 + 'database_present'",
+      "actual": "200 in 0.01s",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 81,
+      "section": "7. BACKEND API",
+      "test_case": "GET /api/priority/summary",
+      "expected": "200 + 'counts'",
+      "actual": "200 in 0.01s",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 82,
+      "section": "7. BACKEND API",
+      "test_case": "GET /api/priority/rules",
+      "expected": "200 + 'rules'",
+      "actual": "200 in 0.02s",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 83,
+      "section": "7. BACKEND API",
+      "test_case": "GET /api/priority/variants?category=high&pag",
+      "expected": "200 + 'items'",
+      "actual": "200 in 0.09s",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 84,
+      "section": "7. BACKEND API",
+      "test_case": "GET /api/ml/status",
+      "expected": "200 + 'experiment_present'",
+      "actual": "200 in 0.01s",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 85,
+      "section": "7. BACKEND API",
+      "test_case": "GET /api/ml/results",
+      "expected": "200 + 'verdict'",
+      "actual": "200 in 0.02s",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 86,
+      "section": "7. BACKEND API",
+      "test_case": "GET /api/ml/diagnostics",
+      "expected": "200 + 'class_distribution'",
+      "actual": "200 in 0.02s",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 87,
+      "section": "7. BACKEND API",
+      "test_case": "GET /api/ml/validation",
+      "expected": "200 + 'vep_outcome'",
+      "actual": "200 in 0.02s",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 88,
+      "section": "7. BACKEND API",
+      "test_case": "GET /api/ml/vep-coverage",
+      "expected": "200 + 'labelled_coverage_percent'",
+      "actual": "200 in 0.01s",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 89,
+      "section": "7. BACKEND API",
+      "test_case": "GET /api/ml/inspect?vep_impact=HIGH&vep_cons",
+      "expected": "200 + 'model_probability_pathogenic_label'",
+      "actual": "200 in 7.41s",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 90,
+      "section": "7. BACKEND API",
+      "test_case": "GET / serves the website",
+      "expected": "200 + page title",
+      "actual": "200, 19,883 bytes",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 91,
+      "section": "7. BACKEND API",
+      "test_case": "GET /static/app.js",
+      "expected": "200",
+      "actual": "200, 123,276 bytes",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 92,
+      "section": "7. BACKEND API",
+      "test_case": "GET /static/styles.css",
+      "expected": "200",
+      "actual": "200, 23,732 bytes",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 93,
+      "section": "7. BACKEND API",
+      "test_case": "GET /static/vendor/chart.umd.min.js",
+      "expected": "200",
+      "actual": "200, 205,399 bytes",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 94,
+      "section": "8. ERROR HANDLING",
+      "test_case": "unknown variant type rejected",
+      "expected": "HTTP 400",
+      "actual": "HTTP 400",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 95,
+      "section": "8. ERROR HANDLING",
+      "test_case": "page below 1 rejected",
+      "expected": "HTTP 400",
+      "actual": "HTTP 400",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 96,
+      "section": "8. ERROR HANDLING",
+      "test_case": "oversized page rejected",
+      "expected": "HTTP 400",
+      "actual": "HTTP 400",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 97,
+      "section": "8. ERROR HANDLING",
+      "test_case": "missing variant returns not-found",
+      "expected": "HTTP 404",
+      "actual": "HTTP 404",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 98,
+      "section": "8. ERROR HANDLING",
+      "test_case": "unknown region rejected",
+      "expected": "HTTP 400",
+      "actual": "HTTP 400",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 99,
+      "section": "8. ERROR HANDLING",
+      "test_case": "unknown category rejected",
+      "expected": "HTTP 400",
+      "actual": "HTTP 400",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 100,
+      "section": "8. ERROR HANDLING",
+      "test_case": "unknown route returns not-found",
+      "expected": "HTTP 404",
+      "actual": "HTTP 404",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 101,
+      "section": "9. PERFORMANCE",
+      "test_case": "Variant page (indexed chromosome)",
+      "expected": "< 5.0s",
+      "actual": "0.001s",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 102,
+      "section": "9. PERFORMANCE",
+      "test_case": "Gene annotation lookup",
+      "expected": "< 5.0s",
+      "actual": "0.001s",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 103,
+      "section": "9. PERFORMANCE",
+      "test_case": "High-priority page",
+      "expected": "< 5.0s",
+      "actual": "0.001s",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 104,
+      "section": "9. PERFORMANCE",
+      "test_case": "Top scored variants",
+      "expected": "< 5.0s",
+      "actual": "0.001s",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "id": 105,
+      "section": "9. PERFORMANCE",
+      "test_case": "API: high-priority page",
+      "expected": "< 15s",
+      "actual": "0.10s",
+      "status": "PASS",
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+==============================================================================
+  GenomePredict India - Phase 5 bias-aware ML experiment
+==============================================================================
+
+[1/6] Loading labelled dataset ...
+      variants with a label and VEP features : 5,944
+      pathogenic / benign                    : 457 / 5,487
+      imbalance                              : 1 : 12.01
+      majority-class accuracy                : 0.9231
+      distinct genes (grouping key)          : 2,486
+      chromosomes represented                : 23
+
+      gene-grouped split -> train 4,839 (390 pathogenic), test 1,105 (67 pathogenic)
+      genes appearing in both train and test : 0  OK
+
+[2/6] Baselines ...
+      majority      acc=0.9394  bal_acc=0.5000  recall=0.0000  PR-AUC=0.0606
+      one rule      acc=0.9891  bal_acc=0.9104  recall=0.8209  F1=0.9016  PR-AUC=0.8749
+
+[3/6] Training and evaluating models on each feature set ...
+
+      --- feature set: Context only (no VEP) (6 raw features) ---
+      logistic_regression  test PR-AUC=0.3125  ROC-AUC=0.6286  recall@tuned=0.2388  F1@tuned=0.3855  (2.4s)
+      random_forest        test PR-AUC=0.2915  ROC-AUC=0.5966  recall@tuned=0.2388  F1@tuned=0.3765  (19.7s)
+      gradient_boosting    test PR-AUC=0.2917  ROC-AUC=0.5996  recall@tuned=0.2388  F1@tuned=0.3636  (3.7s)
+      decision_tree        test PR-AUC=0.2954  ROC-AUC=0.6082  recall@tuned=0.2388  F1@tuned=0.3765  (1.1s)
+      svm_rbf              test PR-AUC=0.2707  ROC-AUC=0.6363  recall@tuned=0.2388  F1@tuned=0.3516  (33.9s)
+
+      --- feature set: Context + VEP consequence (8 raw features) ---
+      logistic_regression  test PR-AUC=0.8834  ROC-AUC=0.9857  recall@tuned=0.8209  F1@tuned=0.9016  (1.5s)
+      random_forest        test PR-AUC=0.8899  ROC-AUC=0.9868  recall@tuned=0.8209  F1@tuned=0.9016  (19.8s)
+      gradient_boosting    test PR-AUC=0.8881  ROC-AUC=0.9867  recall@tuned=0.8209  F1@tuned=0.9016  (4.6s)
+      decision_tree        test PR-AUC=0.8862  ROC-AUC=0.9806  recall@tuned=0.8209  F1@tuned=0.9016  (1.3s)
+      svm_rbf              test PR-AUC=0.6679  ROC-AUC=0.9579  recall@tuned=0.9701  F1@tuned=0.5098  (8.9s)
+
+      --- feature set: + SIFT / PolyPhen-2 (circular) (10 raw features) ---
+      logistic_regression  test PR-AUC=0.9532  ROC-AUC=0.9935  recall@tuned=0.9254  F1@tuned=0.8921  (1.5s)
+      random_forest        test PR-AUC=0.9461  ROC-AUC=0.9916  recall@tuned=0.9254  F1@tuned=0.8552  (20.0s)
+      gradient_boosting    test PR-AUC=0.9436  ROC-AUC=0.9913  recall@tuned=0.9254  F1@tuned=0.8921  (5.6s)
+      decision_tree        test PR-AUC=0.9229  ROC-AUC=0.9781  recall@tuned=0.9254  F1@tuned=0.8267  (1.4s)
+      svm_rbf              test PR-AUC=0.8284  ROC-AUC=0.9771  recall@tuned=0.9104  F1@tuned=0.8472  (6.7s)
+
+[4/6] Harder check: hold out whole chromosomes ...
+      train on chr3-X (4,792), test on chr1-2 (1,152)
+      random forest PR-AUC=0.9070   one rule PR-AUC=0.8909
+
+[5/6] Explainability (permutation importance on the test set) ...
+      vep_impact               +0.7294 +/- 0.0104
+      vep_consequence          +0.0750 +/- 0.0172
+      n_genes                  +0.0033 +/- 0.0025
+      gene_biotype             +0.0000 +/- 0.0000
+      abs_length_change        -0.0019 +/- 0.0011
+      variant_type             -0.0020 +/- 0.0011
+      indel_frame              -0.0024 +/- 0.0011
+      region_label             -0.0081 +/- 0.0028
+
+[6/6] Does any model beat the one-rule baseline? ...
+      one rule PR-AUC                 : 0.8749
+      best model gain (non-circular)  : +0.0151
+      meaningful improvement          : False
+
+      Model      : models\variant_classifier_v1.joblib
+      Results    : dataset\processed\ml_experiment_results.json
+      Total time : 159.1s
+
+EXIT=0

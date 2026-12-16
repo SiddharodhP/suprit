@@ -1,0 +1,271 @@
+{
+  "generated_at_utc": "2026-11-11T15:34:19+00:00",
+  "purpose": "Extend VEP consequence coverage to every ClinVar binary-labelled variant so the Phase 5 experiment can be evaluated genome-wide rather than on chromosomes 1-2 only.",
+  "ensembl_release": 116,
+  "vep_records_before": 5170,
+  "vep_records_after": 9766,
+  "records_added": 4596,
+  "variants_submitted": 4596,
+  "variants_annotated": 4596,
+  "failed_chunks": 0,
+  "labelled_variants": 5944,
+  "labelled_variants_with_vep": 5944,
+  "labelled_coverage_percent": 100.0,
+  "coverage_before_by_chromosome": {
+    "1": {
+      "covered": 573,
+      "labelled": 573,
+      "pct": 100.0
+    },
+    "2": {
+      "covered": 579,
+      "labelled": 579,
+      "pct": 100.0
+    },
+    "3": {
+      "covered": 154,
+      "labelled": 303,
+      "pct": 50.8
+    },
+    "4": {
+      "covered": 2,
+      "labelled": 175,
+      "pct": 1.1
+    },
+    "5": {
+      "covered": 4,
+      "labelled": 271,
+      "pct": 1.5
+    },
+    "6": {
+      "covered": 3,
+      "labelled": 233,
+      "pct": 1.3
+    },
+    "7": {
+      "covered": 4,
+      "labelled": 298,
+      "pct": 1.3
+    },
+    "8": {
+      "covered": 0,
+      "labelled": 215,
+      "pct": 0.0
+    },
+    "9": {
+      "covered": 2,
+      "labelled": 278,
+      "pct": 0.7
+    },
+    "10": {
+      "covered": 3,
+      "labelled": 220,
+      "pct": 1.4
+    },
+    "11": {
+      "covered": 2,
+      "labelled": 332,
+      "pct": 0.6
+    },
+    "12": {
+      "covered": 2,
+      "labelled": 257,
+      "pct": 0.8
+    },
+    "13": {
+      "covered": 3,
+      "labelled": 113,
+      "pct": 2.7
+    },
+    "14": {
+      "covered": 1,
+      "labelled": 174,
+      "pct": 0.6
+    },
+    "15": {
+      "covered": 2,
+      "labelled": 211,
+      "pct": 0.9
+    },
+    "16": {
+      "covered": 4,
+      "labelled": 317,
+      "pct": 1.3
+    },
+    "17": {
+      "covered": 2,
+      "labelled": 348,
+      "pct": 0.6
+    },
+    "18": {
+      "covered": 0,
+      "labelled": 89,
+      "pct": 0.0
+    },
+    "19": {
+      "covered": 5,
+      "labelled": 304,
+      "pct": 1.6
+    },
+    "20": {
+      "covered": 3,
+      "labelled": 127,
+      "pct": 2.4
+    },
+    "21": {
+      "covered": 0,
+      "labelled": 80,
+      "pct": 0.0
+    },
+    "22": {
+      "covered": 0,
+      "labelled": 125,
+      "pct": 0.0
+    },
+    "X": {
+      "covered": 0,
+      "labelled": 322,
+      "pct": 0.0
+    }
+  },
+  "coverage_after_by_chromosome": {
+    "1": {
+      "covered": 573,
+      "labelled": 573,
+      "pct": 100.0
+    },
+    "2": {
+      "covered": 579,
+      "labelled": 579,
+      "pct": 100.0
+    },
+    "3": {
+      "covered": 303,
+      "labelled": 303,
+      "pct": 100.0
+    },
+    "4": {
+      "covered": 175,
+      "labelled": 175,
+      "pct": 100.0
+    },
+    "5": {
+      "covered": 271,
+      "labelled": 271,
+      "pct": 100.0
+    },
+    "6": {
+      "covered": 233,
+      "labelled": 233,
+      "pct": 100.0
+    },
+    "7": {
+      "covered": 298,
+      "labelled": 298,
+      "pct": 100.0
+    },
+    "8": {
+      "covered": 215,
+      "labelled": 215,
+      "pct": 100.0
+    },
+    "9": {
+      "covered": 278,
+      "labelled": 278,
+      "pct": 100.0
+    },
+    "10": {
+      "covered": 220,
+      "labelled": 220,
+      "pct": 100.0
+    },
+    "11": {
+      "covered": 332,
+      "labelled": 332,
+      "pct": 100.0
+    },
+    "12": {
+      "covered": 257,
+      "labelled": 257,
+      "pct": 100.0
+    },
+    "13": {
+      "covered": 113,
+      "labelled": 113,
+      "pct": 100.0
+    },
+    "14": {
+      "covered": 174,
+      "labelled": 174,
+      "pct": 100.0
+    },
+    "15": {
+      "covered": 211,
+      "labelled": 211,
+      "pct": 100.0
+    },
+    "16": {
+      "covered": 317,
+      "labelled": 317,
+      "pct": 100.0
+    },
+    "17": {
+      "covered": 348,
+      "labelled": 348,
+      "pct": 100.0
+    },
+    "18": {
+      "covered": 89,
+      "labelled": 89,
+      "pct": 100.0
+    },
+    "19": {
+      "covered": 304,
+      "labelled": 304,
+      "pct": 100.0
+    },
+    "20": {
+      "covered": 127,
+      "labelled": 127,
+      "pct": 100.0
+    },
+    "21": {
+      "covered": 80,
+      "labelled": 80,
+      "pct": 100.0
+    },
+    "22": {
+      "covered": 125,
+      "labelled": 125,
+      "pct": 100.0
+    },
+    "X": {
+      "covered": 322,
+      "labelled": 322,
+      "pct": 100.0
+    }
+  },
+  "consequence_counts_added": {
+    "synonymous_variant": 2218,
+    "missense_variant": 736,
+    "intron_variant": 489,
+    "splice_polypyrimidine_tract_variant": 343,
+    "splice_region_variant": 311,
+    "stop_gained": 111,
+    "non_coding_transcript_exon_variant": 106,
+    "frameshift_variant": 91,
+    "3_prime_UTR_variant": 55,
+    "splice_donor_variant": 47,
+    "splice_acceptor_variant": 25,
+    "5_prime_UTR_variant": 18,
+    "splice_donor_region_variant": 14,
+    "stop_lost": 10,
+    "splice_donor_5th_base_variant": 7,
+    "start_lost": 5,
+    "inframe_deletion": 4,
+    "stop_retained_variant": 3,
+    "inframe_insertion": 2,
+    "mature_miRNA_variant": 1
+  },
+  "note": "Existing VEP records were preserved; this run only inserted variants that had no record. Phase 3 outputs are unchanged."
+}

@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GenomePredict India &mdash; Genomic Variant Investigation Platform</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%231f5fa8'/><text x='16' y='22' font-family='Arial' font-size='16' font-weight='700' fill='white' text-anchor='middle'>GP</text></svg>">
+<script>
+  /* Apply the saved theme before the page paints, so it never flashes. */
+  try {
+    document.documentElement.dataset.theme = localStorage.getItem('gp_theme') === 'dark' ? 'dark' : 'light';
+  } catch (_) {
+    document.documentElement.dataset.theme = 'light';
+  }
+</script>
+<link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main-content">Skip to main content</a>
+
+<!-- ======================= SIDEBAR ======================= -->
+<aside class="sidebar" id="sidebar" aria-label="Primary sidebar">
+  <div class="brand">
+    <div class="brand-mark" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+        <path d="M6 2c0 5 12 5 12 10S6 17 6 22"/>
+        <path d="M18 2c0 5-12 5-12 10s12 5 12 10"/>
+        <path d="M8.5 5.5h7M7 9h10M7 15h10M8.5 18.5h7"/>
+      </svg>
+    </div>
+    <div class="brand-text">
+      <strong>GenomePredict</strong>
+      <span>India</span>
+    </div>
+  </div>
+
+  <nav class="nav" aria-label="Main navigation">
+    <p class="nav-label">Platform</p>
+    <a href="#/" class="nav-item" data-route="/">
+      <span>Dashboard</span>
+    </a>
+    <a href="#/ml" class="nav-item" data-route="/ml">
+      <span>Machine Learning</span>
+    </a>
+    <a href="#/investigate" class="nav-item" data-route="/investigate">
+      <span>Variant Investigation</span>
+    </a>
+    <a href="#/reports" class="nav-item" data-route="/reports">
+      <span>Reports</span>
+      <span class="nav-badge" id="nav-pin-count" hidden>0</span>
+    </a>
+    <a href="#/evidence" class="nav-item" data-route="/evidence">
+      <span>Evidence Analysis</span>
+    </a>
+    <a href="#/about" class="nav-item" data-route="/about">
+      <span>Methodology</span>
+    </a>
+  </nav>
+
+  <div class="sidebar-foot">
+    <div class="pill" id="sb-status"><span class="dot" aria-hidden="true"></span><span>checking&hellip;</span></div>
+    <p class="muted tiny">GRCh38 cohort variant catalogue.<br>No individual genotypes.</p>
+  </div>
+</aside>
+
+<button class="menu-btn" id="menuBtn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">&#9776;</button>
+
+<!-- ======================= MAIN ======================= -->
+<main class="main" id="main-content" tabindex="-1">
+
+  <!-- Global Investigation Topbar -->
+  <header class="topbar" aria-label="Global variant search">
+    <form class="omni-form" id="omni-form" role="search">
+      <label class="sr-only" for="omni-input">Search variant, gene, locus or ClinVar ID</label>
+      <input
+        type="search"
+        id="omni-input"
+        placeholder="Search variant (e.g. chr13:32338167:C&gt;G), gene (BRCA2), locus (chr17:43044295-43125483), or ClinVar ID"
+        autocomplete="off"
+      >
+      <button type="submit" class="btn btn-primary">Investigate</button>
+    </form>
+    <div class="topbar-actions">
+      <a href="#/reports" class="btn btn-ghost" id="topbar-basket">
+        Workspace <span class="badge-count" id="topbar-pin-count">0</span>
+      </a>
+      <button type="button" class="btn btn-ghost" id="theme-toggle" aria-pressed="false">Dark mode</button>
+    </div>
+  </header>
+  <div class="omni-feedback" id="omni-feedback" hidden role="status" aria-live="polite"></div>
+
+  <!-- ---------- 1. DASHBOARD ---------- -->
+  <section class="view" id="view-/" aria-labelledby="h-dashboard">
+    <div class="hero compact">
+      <div class="hero-inner">
+        <h1 id="h-dashboard">GenomePredict <em>India</em></h1>
+        <p class="lede">
+          Variant analysis platform for the 18-million-site IndiGenomes (GRCh38) Indian cohort catalogue.
+          Look up a variant, see its annotation and ClinVar / VEP evidence, check the machine-learning prediction,
+          and export a report.
+        </p>
+        <div class="dash-cta-row">
+          <a href="#/ml" class="btn btn-primary btn-lg">Machine Learning Model</a>
+          <button type="button" class="btn btn-lg" id="dash-primary-cta">Investigate a Variant</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Recent investigations -->
+    <div class="grid-2">
+      <div class="panel">
+        <div class="panel-head row-between">
+          <div>
+            <h3>Recent Investigations</h3>
+            <p class="muted tiny">Variants looked up in this browser</p>
+          </div>
+          <button type="button" class="btn btn-sm" id="dash-clear-hist" hidden>Clear</button>
+        </div>
+        <div id="dash-recent-investigations"></div>
+      </div>
+
+    </div>
+
+    <!-- Catalogue charts -->
+    <div class="grid-2" id="dash-charts">
+      <div class="panel">
+        <div class="panel-head">
+          <h3>Variant Types</h3>
+          <p class="muted tiny">Sites in the catalogue by type</p>
+        </div>
+        <div class="chart-wrap"><canvas id="chart-types" role="img" aria-label="Bar chart of catalogue sites by variant type"></canvas></div>
+      </div>
+      <div class="panel">
+        <div class="panel-head">
+          <h3>Variants per Chromosome</h3>
+          <p class="muted tiny">Sites on chromosomes 1&ndash;22, X and Y</p>
+        </div>
+        <div class="chart-wrap"><canvas id="chart-chroms" role="img" aria-label="Bar chart of variant sites on each chromosome"></canvas></div>
+      </div>
+    </div>
+
+    <!-- Dataset -->
+    <div class="grid-2">
+      <div class="panel">
+        <div class="panel-head">
+          <h3>Dataset</h3>
+          <p class="muted tiny">Source catalogue and database versions</p>
+        </div>
+        <div id="dash-dataset-info"></div>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ---------- 2. VARIANT INVESTIGATION ---------- -->
+  <section class="view" id="view-/investigate" aria-labelledby="h-investigate">
+    <header class="page-head row-between">
+      <div>
+        <h1 id="h-investigate">Variant Investigation</h1>
+        <p class="muted">Look up one variant: model prediction, annotation, ClinVar and papers.</p>
+      </div>
+      <div class="inv-tabs" role="tablist" aria-label="Investigation modes">
+        <button type="button" class="tab-btn active" role="tab" aria-selected="true" data-inv-tab="single" id="tab-inv-single">
+          Variant Search
+        </button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false" data-inv-tab="literature" id="tab-inv-literature">
+          PubMed Literature
+        </button>
+      </div>
+    </header>
+
+    <!-- TAB 1: VARIANT SEARCH -->
+    <div id="inv-pane-single" role="tabpanel" aria-labelledby="tab-inv-single">
+      <div class="panel" style="margin-top:0">
+        <div class="panel-head row-between">
+          <div>
+            <h3>Variant Search</h3>
+            <p class="muted tiny">Enter GRCh38 coordinates or pick an example</p>
+          </div>
+          <div class="head-actions">
+            <button type="button" class="chip-btn qv-ex" data-c="13" data-p="32338167" data-r="C" data-a="G">BRCA2</button>
+            <button type="button" class="chip-btn qv-ex" data-c="7" data-p="117665565" data-r="G" data-a="A">CFTR</button>
+            <button type="button" class="chip-btn qv-ex" data-c="1" data-p="10190" data-r="C" data-a="A">chr1:10190</button>
+            <button type="button" class="chip-btn qv-ex" data-c="13" data-p="32332592" data-r="A" data-a="C">Not in catalogue</button>
+          </div>
+        </div>
+
+        <form class="filters" id="qv-form" style="border:none;border-radius:0" aria-label="Single variant search form" novalidate>
+          <label for="qv-chrom">Chromosome
+            <input type="text" id="qv-chrom" placeholder="e.g. 13 or chr13" list="qv-chrom-list" required>
+            <datalist id="qv-chrom-list"></datalist>
+          </label>
+          <label for="qv-pos">Genomic position
+            <input type="number" id="qv-pos" placeholder="e.g. 32338167" min="1" step="1" required>
+          </label>
+          <label for="qv-ref">Reference allele (REF)
+            <input type="text" id="qv-ref" placeholder="e.g. C" maxlength="500" required class="mono">
+          </label>
+          <label for="qv-alt">Alternate allele (ALT)
+            <input type="text" id="qv-alt" placeholder="e.g. G" maxlength="500" required class="mono">
+          </label>
+          <label for="qv-assembly">Genome assembly
+            <select id="qv-assembly">
+              <option value="GRCh38" selected>GRCh38 (hg38)</option>
+              <option value="GRCh37">GRCh37 (hg19 - unsupported)</option>
+            </select>
+          </label>
+          <label class="check-label" for="qv-ext">
+            <input type="checkbox" id="qv-ext" checked>
+            <span>Use live databases (VEP, ClinVar, gnomAD, PubMed)</span>
+          </label>
+          <div class="filter-actions">
+            <button type="submit" class="btn btn-primary" id="qv-submit">Investigate Variant</button>
+            <button type="button" class="btn" id="qv-clear">Clear</button>
+          </div>
+        </form>
+        <div id="qv-validation" class="qv-validation" hidden role="alert"></div>
+      </div>
+
+      <!-- Result -->
+      <div id="qv-result"></div>
+    </div>
+
+    <!-- VARIANT LIST: no tab of its own; opened by a gene or region search -->
+    <div id="inv-pane-catalogue" role="region" aria-label="Variant list" hidden>
+      <div id="gene-dossier-banner" hidden></div>
+
+      <details class="list-filters">
+        <summary>Filters</summary>
+      <form class="filters" id="inv-form" aria-label="Variant catalogue filters">
+        <label for="inv-gene">Gene symbol / ID
+          <input type="text" id="inv-gene" placeholder="e.g. BRCA2" maxlength="40" list="inv-gene-list">
+          <datalist id="inv-gene-list"></datalist>
+        </label>
+        <label for="inv-chrom">Chromosome
+          <select id="inv-chrom"><option value="">All</option></select>
+        </label>
+        <label for="inv-posmin">Position from
+          <input type="number" id="inv-posmin" placeholder="e.g. 1000000" min="0">
+        </label>
+        <label for="inv-posmax">Position to
+          <input type="number" id="inv-posmax" placeholder="e.g. 2000000" min="0">
+        </label>
+        <label for="inv-vtype">Variant type
+          <select id="inv-vtype">
+            <option value="">All</option>
+            <option>SNV</option><option>Insertion</option>
+            <option>Deletion</option><option>MNV</option><option>Complex</option>
+          </select>
+        </label>
+        <label for="inv-region">Genomic region
+          <select id="inv-region">
+            <option value="">All regions</option>
+            <option value="cds">Coding exon (CDS)</option>
+            <option value="exonic">Exonic (UTR / non-coding)</option>
+            <option value="intronic">Intronic</option>
+            <option value="intergenic">Intergenic</option>
+          </select>
+        </label>
+        <label for="inv-category">Priority category
+          <select id="inv-category">
+            <option value="high">High research priority</option>
+            <option value="moderate">Moderate research priority</option>
+            <option value="low">Low research priority</option>
+            <option value="insufficient">Insufficient evidence</option>
+            <option value="">All categories</option>
+          </select>
+        </label>
+        <label for="inv-clinsig">ClinVar significance
+          <input type="text" id="inv-clinsig" placeholder="e.g. Pathogenic" maxlength="40">
+        </label>
+        <label for="inv-csq">VEP consequence
+          <input type="text" id="inv-csq" placeholder="e.g. missense" maxlength="40">
+        </label>
+        <label for="inv-sort">Sort by
+          <select id="inv-sort">
+            <option value="score">Priority score</option>
+            <option value="category">Priority category</option>
+            <option value="position">Genomic position</option>
+            <option value="file">Catalogue order</option>
+          </select>
+        </label>
+        <label for="inv-order">Order
+          <select id="inv-order">
+            <option value="desc">Descending</option>
+            <option value="asc">Ascending</option>
+          </select>
+        </label>
+        <label for="inv-size">Rows
+          <select id="inv-size"><option>25</option><option>50</option><option>100</option></select>
+        </label>
+        <label class="check-label" for="inv-hasclinvar">
+          <input type="checkbox" id="inv-hasclinvar">
+          <span>Has ClinVar</span>
+        </label>
+        <label class="check-label" for="inv-hasvep">
+          <input type="checkbox" id="inv-hasvep">
+          <span>Has VEP</span>
+        </label>
+        <div class="filter-actions">
+          <button type="submit" class="btn btn-primary">Search</button>
+          <button type="button" class="btn" id="inv-reset">Reset</button>
+        </div>
+      </form>
+      </details>
+
+      <div class="panel">
+        <div class="panel-head row-between">
+          <div>
+            <h3 id="inv-count">Results</h3>
+            <p class="muted tiny">Click a row to open that variant</p>
+          </div>
+          <div class="pager" id="inv-pager-top"></div>
+        </div>
+        <div class="table-wrap"><table class="data-table" id="inv-table"></table></div>
+        <div class="panel-foot"><div class="pager" id="inv-pager-bottom"></div></div>
+      </div>
+    </div>
+
+    <!-- TAB 2: SCIENTIFIC LITERATURE DISCOVERY (NCBI PUBMED) -->
+    <div id="inv-pane-literature" role="tabpanel" aria-labelledby="tab-inv-literature" hidden>
+      <div class="panel" style="margin-top:0">
+        <div class="panel-head row-between">
+          <div>
+            <h3>PubMed Literature</h3>
+            <p class="muted tiny">Search papers by gene, variant and year</p>
+          </div>
+          <div class="head-actions">
+            <button type="button" class="chip-btn lit-ex" data-g="BRAF" data-v="V600E">BRAF V600E</button>
+            <button type="button" class="chip-btn lit-ex" data-g="BRCA2" data-v="">BRCA2 Gene</button>
+            <button type="button" class="chip-btn lit-ex" data-g="CFTR" data-v="rs113993960">CFTR rs113993960</button>
+          </div>
+        </div>
+        <form class="filters" id="lit-form" style="border:none;border-radius:0" aria-label="PubMed literature search form">
+          <label for="lit-gene">Gene name
+            <input type="text" id="lit-gene" placeholder="e.g. BRCA2, BRAF" list="inv-gene-list" maxlength="30">
+          </label>
+          <label for="lit-variant">Variant identifier
+            <input type="text" id="lit-variant" placeholder="e.g. rs121913529, V600E, c.1799T>A" maxlength="100" class="mono">
+          </label>
+          <label for="lit-year-from">Year from
+            <input type="number" id="lit-year-from" placeholder="e.g. 2018" min="1900" max="2100">
+          </label>
+          <label for="lit-year-to">Year to
+            <input type="number" id="lit-year-to" placeholder="e.g. 2026" min="1900" max="2100">
+          </label>
+          <label for="lit-sort">Search relevance / sort
+            <select id="lit-sort">
+              <option value="relevance" selected>Relevance (best match)</option>
+              <option value="pub_date">Publication year (newest first)</option>
+            </select>
+          </label>
+          <div class="filter-actions">
+            <button type="submit" class="btn btn-primary" id="lit-submit">Search PubMed</button>
+            <button type="button" class="btn" id="lit-clear">Clear</button>
+          </div>
+        </form>
+        <div id="lit-results">
+          <div class="panel-body tiny muted">Enter a gene symbol or variant identifier above to search NCBI PubMed with full abstract retrieval.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ---------- 3. EVIDENCE ANALYSIS ---------- -->
+  <section class="view" id="view-/evidence" aria-labelledby="h-evidence">
+    <header class="page-head">
+      <h1 id="h-evidence">Evidence Analysis</h1>
+      <p class="muted">How much of the catalogue has annotation, ClinVar and VEP evidence.</p>
+    </header>
+    <div id="evidence-body"></div>
+  </section>
+
+  <!-- ---------- 4b. MACHINE LEARNING ---------- -->
+  <section class="view" id="view-/ml" aria-labelledby="h-ml">
+    <header class="page-head">
+      <h1 id="h-ml">Machine Learning Model</h1>
+      <p class="muted">Pathogenic vs benign classifier trained on ClinVar-labelled variants: dataset, model comparison, evaluation and a live prediction.</p>
+    </header>
+    <div id="ml-body"></div>
+  </section>
+
+  <!-- ---------- 5. RESEARCH REPORTS ---------- -->
+  <section class="view" id="view-/reports" aria-labelledby="h-reports">
+    <header class="page-head row-between">
+      <div>
+        <h1 id="h-reports">Research Reports</h1>
+        <p class="muted">Compile pinned variants, gene dossiers, and investigator notes into Markdown or PDF reports.</p>
+      </div>
+      <div class="head-actions no-print" id="report-export-actions"></div>
+    </header>
+    <div id="reports-body"></div>
+  </section>
+
+  <!-- ---------- 6. ABOUT AND METHODOLOGY ---------- -->
+  <section class="view" id="view-/about" aria-labelledby="h-about">
+    <header class="page-head">
+      <h1 id="h-about">About and Methodology</h1>
+      <p class="muted">IndiGenomes dataset provenance, processing &amp; annotation pipeline, and rule-based engine design.</p>
+    </header>
+    <div id="about-body"></div>
+  </section>
+
+</main>
+
+<!-- ---------- VARIANT DETAIL DRAWER ---------- -->
+<div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+<aside class="drawer" id="drawer" hidden aria-label="Variant evidence detail" role="dialog" aria-modal="true">
+  <div class="drawer-head">
+    <h3 id="drawer-title">Variant</h3>
+    <div class="drawer-head-actions">
+      <button type="button" class="btn btn-sm" id="drawer-pin">Pin to Report</button>
+      <button type="button" class="btn-icon" id="drawer-close" aria-label="Close detail panel">&times;</button>
+    </div>
+  </div>
+  <div class="drawer-body" id="drawer-body"></div>
+</aside>
+
+<script src="/static/vendor/chart.umd.min.js"></script>
+<script src="/static/app.js"></script>
+</body>
+</html>

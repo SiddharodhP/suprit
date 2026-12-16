@@ -1,0 +1,176 @@
+{
+  "generated_at_utc": "2026-11-11T10:56:58+00:00",
+  "pipeline_version": "1.0",
+  "source": {
+    "file_name": "IndiGenomes_Variants.vcf.gz",
+    "file_size_bytes": 141404347,
+    "resource": "IndiGenomes (IndiGen programme, CSIR-IGIB)",
+    "resource_url": "https://clingen.igib.res.in/indigen/",
+    "download_url": "https://hgdownload.soe.ucsc.edu/gbdb/hg38/varFreqs/indigenomes/IndiGenomes_Variants.vcf.gz",
+    "publication_doi": "10.1093/nar/gkaa923"
+  },
+  "vcf_header": {
+    "meta_lines": [
+      "##fileformat=VCFv4.1",
+      "##fileDate=20200109",
+      "##handle=VINODS",
+      "##batch=Whole_genome_uniq_variants",
+      "##bioproject_id=PRJNA663992",
+      "##biosample_id=SAMN16191672",
+      "##reference=GCF_000001405.39",
+      "##INFO=<ID=VRT,Number=1,Type=Integer,Description=\"Variation type,1 - SNV: single nucleotide variation,2 - DIV: deletion/insertion variation,3 - HETEROZYGOUS: variable, but undefined at nucleotide level,4 - STR: short tandem repeat (microsatellite) variation, 5 - NAMED: insertion/deletion variation of named repetitive element,6 - NO VARIATON: sequence scanned for variation, but none observed,7 - MIXED: cluster contains submissions from 2 or more allelic classes (not used),8 - MNV: multiple nucleotide variation with alleles of common length greater than 1,9 - Exception\">"
+    ],
+    "column_header": [
+      "CHROM",
+      "POS",
+      "ID",
+      "REF",
+      "ALT",
+      "QUAL",
+      "FILTER",
+      "INFO"
+    ],
+    "n_columns": 8,
+    "fileformat": "VCFv4.1",
+    "file_date": "20200109",
+    "reference": "GCF_000001405.39",
+    "bioproject_id": "PRJNA663992",
+    "biosample_id": "SAMN16191672",
+    "info_fields": [
+      "VRT"
+    ]
+  },
+  "data_model": {
+    "has_format_column": false,
+    "has_sample_columns": false,
+    "sample_ids": [],
+    "individual_level_genotypes_available": false,
+    "allele_frequency_field_present": false,
+    "record_level": "cohort-level unique variant sites",
+    "note": "This VCF contains 8 columns and no FORMAT or sample columns. Each row is a unique variant site observed in the IndiGen cohort, not a genotype belonging to an identified individual. No sample identifiers, genotypes or allele frequencies are present in this file."
+  },
+  "genome_assembly": {
+    "reference_accession": "GCF_000001405.39",
+    "assembly": "GRCh38 (hg38)",
+    "evidence": "##reference=GCF_000001405.39 is the RefSeq accession for GRCh38.p13; the file was obtained from the UCSC hg38 download area and variant IDs are written in chr<N>:<pos>:<ref>><alt> hg38 form."
+  },
+  "counts": {
+    "total_records": 18016257,
+    "total_alt_alleles": 18016257,
+    "multiallelic_records": 0,
+    "malformed_or_skipped_records": 0,
+    "records_on_primary_chromosomes": 17125998,
+    "distinct_contigs": 630
+  },
+  "variant_types": {
+    "SNV": 16079000,
+    "Insertion": 953017,
+    "Deletion": 984240,
+    "MNV": 0,
+    "Complex": 0
+  },
+  "variant_type_definitions": {
+    "SNV": "len(REF) == len(ALT) == 1, both single A/C/G/T bases",
+    "Insertion": "len(ALT) > len(REF) and ALT begins with the REF anchor base",
+    "Deletion": "len(REF) > len(ALT) and REF begins with the ALT anchor base",
+    "MNV": "len(REF) == len(ALT) > 1 (multi-nucleotide substitution)",
+    "Complex": "any other REF/ALT shape, including non-ACGT symbols"
+  },
+  "vrt_info_field": {
+    "description": "dbSNP variation-type code carried in the INFO column of this VCF",
+    "counts": {
+      "1": 16079000,
+      "2": 1937257
+    },
+    "labels": {
+      "1": "SNV - single nucleotide variation",
+      "2": "DIV - deletion/insertion variation",
+      "3": "HETEROZYGOUS - variable, undefined at nucleotide level",
+      "4": "STR - short tandem repeat",
+      "5": "NAMED - insertion/deletion of named repetitive element",
+      "6": "NO VARIATION",
+      "7": "MIXED",
+      "8": "MNV - multiple nucleotide variation",
+      "9": "Exception"
+    }
+  },
+  "snv_detail": {
+    "substitutions": {
+      "G>A": 2271739,
+      "C>T": 2252766,
+      "T>C": 2167607,
+      "A>G": 2162138,
+      "G>T": 1174221,
+      "C>A": 1156128,
+      "G>C": 891542,
+      "C>G": 882521,
+      "T>A": 817649,
+      "A>T": 798827,
+      "T>G": 759098,
+      "A>C": 744764
+    },
+    "transitions": 8854250,
+    "transversions": 7224750,
+    "ti_tv_ratio": 1.2255,
+    "ref_base_counts": {
+      "A": 3705729,
+      "C": 4291415,
+      "G": 4337502,
+      "T": 3744354
+    },
+    "alt_base_counts": {
+      "A": 4245516,
+      "C": 3803913,
+      "G": 3803757,
+      "T": 4225814
+    }
+  },
+  "indel_detail": {
+    "length_distribution": {
+      "1": 667001,
+      "2": 290272,
+      "3": 175443,
+      "4-5": 250767,
+      "6-10": 227403,
+      "11-20": 170568,
+      "21-50": 131464,
+      ">50": 24339
+    }
+  },
+  "contig_classes": {
+    "allele_counts": {
+      "primary": 17125998,
+      "alt": 388038,
+      "random": 253249,
+      "unplaced": 246887,
+      "hla": 2085
+    },
+    "definitions": {
+      "primary": "Chromosomes 1-22, X, Y",
+      "random": "Unlocalised scaffolds assigned to a chromosome (*_random)",
+      "alt": "Alternate haplotype scaffolds (*_alt)",
+      "unplaced": "Unplaced scaffolds (Un_*)",
+      "hla": "HLA allele reference contigs"
+    }
+  },
+  "outputs": {
+    "database": "dataset/processed/variants.db",
+    "database_size_bytes": 889151488,
+    "chromosome_csv": "dataset/processed/chromosome_statistics.csv",
+    "sample_csv": "dataset/processed/variants_sample.csv",
+    "sample_csv_rows": 45040,
+    "sample_csv_note": "A readable 1-in-400 extract of the records. The complete 18,016,257 records live in variants.db, which the web application queries directly; writing all of them to CSV would produce an unusable multi-gigabyte file."
+  },
+  "timing_seconds": {
+    "parse": 165.6,
+    "total": 206.6
+  },
+  "limitations": [
+    "No individual-level genotypes: the file has no FORMAT or sample columns.",
+    "No sample identifiers, so no participant can be linked to any record.",
+    "No allele frequencies: the only INFO field in this file is VRT.",
+    "No gene, functional, pathogenicity or disease annotation is present.",
+    "Variant classification here is derived from REF/ALT string shapes and is not a substitute for a dedicated variant normalisation tool.",
+    "Records on alt, random, unplaced and HLA contigs are reported separately because they are not part of the primary assembly."
+  ]
+}

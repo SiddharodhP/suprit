@@ -1,0 +1,53 @@
+[1/6] Configuration: config\prioritization.json (version 1.1)
+[2/6] Loading evidence tables ...
+      78,696 genes
+      17,063 ClinVar records
+      9,766 VEP records  (0s)
+[3/6] Evaluating variants ...
+      199,999 variants (4s)
+      4,199,999 variants (80s)
+      8,199,999 variants (182s)
+      12,199,999 variants (277s)
+      16,199,999 variants (384s)
+      18,016,257 variants evaluated in 437s
+[4/6] Building indexes ...
+      Indexes built in 30s
+[5/6] Exporting prioritised variants ...
+      18,890 rows exported in 11s
+[6/6] Writing summary ...
+
+  Variants evaluated : 18,016,257
+  High research priority              1,215  ( 0.01%)
+  Moderate research priority        160,965  ( 0.89%)
+  Low research priority             897,665  ( 4.98%)
+  Insufficient evidence          16,956,412  (94.12%)
+
+  Evidence tiers:
+    ClinVar assertion + VEP consequence                   7,939
+    ClinVar assertion only                                9,124
+    VEP consequence only                                  1,827
+    Positional annotation only (gene / region)       17,107,108
+    No annotation (not on the primary assembly)         890,259
+
+  Rules fired:
+    H1_clinvar_pathogenic_reviewed                435
+    H2_clinvar_conflicting_reviewed               640
+    H3_vep_high_impact                            140
+    M1_clinvar_pathogenic_unreviewed               16
+    M2_vep_moderate_impact                      3,262
+    M3_clinvar_uncertain_significance           8,493
+    M4_coding_exon_unassessed                 149,092
+    L1_clinvar_benign_reviewed                  4,849
+    L2_vep_low_or_modifier_impact                 846
+    L3_utr_or_noncoding_exon                  891,940
+    M5_clinvar_unusable_in_coding_exon            102
+    L4_clinvar_unusable_in_noncoding_exon           30
+    I4_clinvar_unusable_elsewhere                  77
+    I1_positional_evidence_only            16,066,076
+    I2_no_gene_annotation                     890,259
+
+  Scored variants    : 18,890  (min -18, median 30, max 107)
+  Export             : 18,890 rows
+  Database           : 524,881,920 bytes
+
+EXIT=0

@@ -1,0 +1,221 @@
+{
+  "generated_at_utc": "2026-11-11T11:19:13+00:00",
+  "stage": "gene_region_annotation",
+  "source": {
+    "tool": "Ensembl GTF interval overlap (implemented in this project)",
+    "gtf_file": "Homo_sapiens.GRCh38.116.chr.gtf.gz",
+    "ensembl_release": 116,
+    "assembly": "GRCh38"
+  },
+  "scope": {
+    "chromosomes_annotated": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "X",
+      "Y"
+    ],
+    "note": "Only the primary assembly (1-22, X, Y) is annotated. The source VCF also contains records on alt, random, unplaced and HLA contigs whose UCSC-style names have no counterpart in the Ensembl GTF, so no gene annotation is attempted for them."
+  },
+  "counts": {
+    "variants_annotated": 17125998,
+    "genes_in_annotation": 78696,
+    "genes_with_at_least_one_variant": 56492,
+    "variants_overlapping_more_than_one_gene": 1996287
+  },
+  "region_distribution": {
+    "Coding exon (CDS)": 165637,
+    "Exonic (UTR or non-coding)": 892629,
+    "Intronic": 9840238,
+    "Intergenic": 6227494
+  },
+  "region_definitions": {
+    "Coding exon (CDS)": "Position falls inside an annotated CDS interval of some transcript.",
+    "Exonic (UTR or non-coding)": "Position falls inside an annotated exon but outside every CDS - a UTR of a coding gene, or an exon of a non-coding gene.",
+    "Intronic": "Position falls within an annotated gene's span but outside all of its exons.",
+    "Intergenic": "Position falls outside the span of every gene in the Ensembl annotation. This means no gene is annotated there, not that the position is unimportant."
+  },
+  "top_genes_by_variant_count": [
+    {
+      "gene_id": "ENSG00000078328",
+      "gene_name": "RBFOX1",
+      "biotype": "protein_coding",
+      "variants": 20897
+    },
+    {
+      "gene_id": "ENSG00000183117",
+      "gene_name": "CSMD1",
+      "biotype": "protein_coding",
+      "variants": 20430
+    },
+    {
+      "gene_id": "ENSG00000153707",
+      "gene_name": "PTPRD",
+      "biotype": "protein_coding",
+      "variants": 16316
+    },
+    {
+      "gene_id": "ENSG00000174469",
+      "gene_name": "CNTNAP2",
+      "biotype": "protein_coding",
+      "variants": 12929
+    },
+    {
+      "gene_id": "ENSG00000150672",
+      "gene_name": "DLG2",
+      "biotype": "protein_coding",
+      "variants": 12661
+    },
+    {
+      "gene_id": "ENSG00000198947",
+      "gene_name": "DMD",
+      "biotype": "protein_coding",
+      "variants": 11861
+    },
+    {
+      "gene_id": "ENSG00000188107",
+      "gene_name": "EYS",
+      "biotype": "protein_coding",
+      "variants": 11438
+    },
+    {
+      "gene_id": "ENSG00000172264",
+      "gene_name": "MACROD2",
+      "biotype": "protein_coding",
+      "variants": 10845
+    },
+    {
+      "gene_id": "ENSG00000168702",
+      "gene_name": "LRP1B",
+      "biotype": "protein_coding",
+      "variants": 10741
+    },
+    {
+      "gene_id": "ENSG00000185565",
+      "gene_name": "LSAMP",
+      "biotype": "protein_coding",
+      "variants": 10354
+    },
+    {
+      "gene_id": "ENSG00000150275",
+      "gene_name": "PCDH15",
+      "biotype": "protein_coding",
+      "variants": 10254
+    },
+    {
+      "gene_id": "ENSG00000185008",
+      "gene_name": "ROBO2",
+      "biotype": "protein_coding",
+      "variants": 9395
+    },
+    {
+      "gene_id": "ENSG00000189283",
+      "gene_name": "FHIT",
+      "biotype": "protein_coding",
+      "variants": 9341
+    },
+    {
+      "gene_id": "ENSG00000183230",
+      "gene_name": "CTNNA3",
+      "biotype": "protein_coding",
+      "variants": 9324
+    },
+    {
+      "gene_id": "ENSG00000186153",
+      "gene_name": "WWOX",
+      "biotype": "protein_coding",
+      "variants": 9200
+    },
+    {
+      "gene_id": "ENSG00000152208",
+      "gene_name": "GRID2",
+      "biotype": "protein_coding",
+      "variants": 8918
+    },
+    {
+      "gene_id": "ENSG00000021645",
+      "gene_name": "NRXN3",
+      "biotype": "protein_coding",
+      "variants": 8606
+    },
+    {
+      "gene_id": "ENSG00000185053",
+      "gene_name": "SGCZ",
+      "biotype": "protein_coding",
+      "variants": 8462
+    },
+    {
+      "gene_id": "ENSG00000184305",
+      "gene_name": "CCSER1",
+      "biotype": "protein_coding",
+      "variants": 8362
+    },
+    {
+      "gene_id": "ENSG00000113448",
+      "gene_name": "PDE4D",
+      "biotype": "protein_coding",
+      "variants": 8323
+    },
+    {
+      "gene_id": "ENSG00000149972",
+      "gene_name": "CNTN5",
+      "biotype": "protein_coding",
+      "variants": 8184
+    },
+    {
+      "gene_id": "ENSG00000179399",
+      "gene_name": "GPC5",
+      "biotype": "protein_coding",
+      "variants": 8166
+    },
+    {
+      "gene_id": "ENSG00000187391",
+      "gene_name": "MAGI2",
+      "biotype": "protein_coding",
+      "variants": 8142
+    },
+    {
+      "gene_id": "ENSG00000066032",
+      "gene_name": "CTNNA2",
+      "biotype": "protein_coding",
+      "variants": 7991
+    },
+    {
+      "gene_id": "ENSG00000179915",
+      "gene_name": "NRXN1",
+      "biotype": "protein_coding",
+      "variants": 7970
+    }
+  ],
+  "outputs": {
+    "database": "dataset/processed/annotations.db",
+    "database_size_bytes": 537460736
+  },
+  "limitations": [
+    "Gene assignment is positional overlap only. It states where a variant sits, not that the variant affects that gene's function.",
+    "No amino-acid change or transcript consequence term is produced at this stage; those come from the Ensembl VEP REST subset.",
+    "Indel positions use the VCF anchor base, so a variant at an exon boundary may be classified by its anchor rather than by the altered bases.",
+    "Region classes are derived from merged exon and CDS intervals across all transcripts, so a position coding in one transcript and intronic in another is reported as coding.",
+    "Intergenic means no Ensembl gene is annotated at that position. It is not evidence that the position has no biological role.",
+    "Records on non-primary contigs are not annotated at all."
+  ]
+}

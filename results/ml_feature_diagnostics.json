@@ -1,0 +1,686 @@
+{
+  "generated_at_utc": "2026-11-11T15:12:14+00:00",
+  "class_distribution": {
+    "clinvar_matched": 17063,
+    "binary_labelled": 5944,
+    "pathogenic": 457,
+    "benign": 5487,
+    "excluded_uncertain": 10229,
+    "excluded_conflicting": 640,
+    "raw_assertions": {
+      "Likely_benign": 5186,
+      "Pathogenic": 172,
+      "Likely_pathogenic": 168,
+      "Benign": 159,
+      "Benign/Likely_benign": 142,
+      "Pathogenic/Likely_pathogenic": 116,
+      "Likely_pathogenic/Pathogenic,_low_penetrance": 1
+    }
+  },
+  "vep_impact": {
+    "LOW": {
+      "pathogenic": 0,
+      "benign": 784,
+      "total": 784,
+      "pct_path": 0.0
+    },
+    "MODIFIER": {
+      "pathogenic": 0,
+      "benign": 185,
+      "total": 185,
+      "pct_path": 0.0
+    },
+    "MODERATE": {
+      "pathogenic": 22,
+      "benign": 83,
+      "total": 105,
+      "pct_path": 21.0
+    },
+    "HIGH": {
+      "pathogenic": 74,
+      "benign": 0,
+      "total": 74,
+      "pct_path": 100.0
+    }
+  },
+  "vep_consequence": {
+    "synonymous_variant": {
+      "pathogenic": 0,
+      "benign": 592,
+      "total": 592,
+      "pct_path": 0.0
+    },
+    "missense_variant": {
+      "pathogenic": 22,
+      "benign": 128,
+      "total": 150,
+      "pct_path": 14.7
+    },
+    "intron_variant": {
+      "pathogenic": 0,
+      "benign": 138,
+      "total": 138,
+      "pct_path": 0.0
+    },
+    "splice_polypyrimidine_tract_variant": {
+      "pathogenic": 0,
+      "benign": 88,
+      "total": 88,
+      "pct_path": 0.0
+    },
+    "splice_region_variant": {
+      "pathogenic": 0,
+      "benign": 59,
+      "total": 59,
+      "pct_path": 0.0
+    },
+    "stop_gained": {
+      "pathogenic": 34,
+      "benign": 4,
+      "total": 38,
+      "pct_path": 89.5
+    },
+    "frameshift_variant": {
+      "pathogenic": 29,
+      "benign": 1,
+      "total": 30,
+      "pct_path": 96.7
+    },
+    "non_coding_transcript_exon_variant": {
+      "pathogenic": 0,
+      "benign": 22,
+      "total": 22,
+      "pct_path": 0.0
+    },
+    "splice_donor_variant": {
+      "pathogenic": 7,
+      "benign": 2,
+      "total": 9,
+      "pct_path": 77.8
+    },
+    "3_prime_UTR_variant": {
+      "pathogenic": 0,
+      "benign": 7,
+      "total": 7,
+      "pct_path": 0.0
+    },
+    "splice_donor_region_variant": {
+      "pathogenic": 0,
+      "benign": 4,
+      "total": 4,
+      "pct_path": 0.0
+    },
+    "5_prime_UTR_variant": {
+      "pathogenic": 0,
+      "benign": 4,
+      "total": 4,
+      "pct_path": 0.0
+    },
+    "splice_acceptor_variant": {
+      "pathogenic": 3,
+      "benign": 0,
+      "total": 3,
+      "pct_path": 100.0
+    },
+    "splice_donor_5th_base_variant": {
+      "pathogenic": 0,
+      "benign": 1,
+      "total": 1,
+      "pct_path": 0.0
+    },
+    "inframe_deletion": {
+      "pathogenic": 0,
+      "benign": 1,
+      "total": 1,
+      "pct_path": 0.0
+    },
+    "start_lost": {
+      "pathogenic": 1,
+      "benign": 0,
+      "total": 1,
+      "pct_path": 100.0
+    },
+    "stop_lost": {
+      "pathogenic": 0,
+      "benign": 1,
+      "total": 1,
+      "pct_path": 0.0
+    }
+  },
+  "within_missense": {
+    "sift": {
+      "tolerated": {
+        "pathogenic": 1,
+        "benign": 36,
+        "total": 37,
+        "pct_path": 2.7
+      },
+      "deleterious": {
+        "pathogenic": 14,
+        "benign": 6,
+        "total": 20,
+        "pct_path": 70.0
+      },
+      "(none)": {
+        "pathogenic": 0,
+        "benign": 19,
+        "total": 19,
+        "pct_path": 0.0
+      },
+      "deleterious_low_confidence": {
+        "pathogenic": 7,
+        "benign": 11,
+        "total": 18,
+        "pct_path": 38.9
+      },
+      "tolerated_low_confidence": {
+        "pathogenic": 0,
+        "benign": 11,
+        "total": 11,
+        "pct_path": 0.0
+      }
+    },
+    "polyphen": {
+      "benign": {
+        "pathogenic": 2,
+        "benign": 54,
+        "total": 56,
+        "pct_path": 3.6
+      },
+      "probably_damaging": {
+        "pathogenic": 12,
+        "benign": 8,
+        "total": 20,
+        "pct_path": 60.0
+      },
+      "(none)": {
+        "pathogenic": 3,
+        "benign": 11,
+        "total": 14,
+        "pct_path": 21.4
+      },
+      "possibly_damaging": {
+        "pathogenic": 4,
+        "benign": 5,
+        "total": 9,
+        "pct_path": 44.4
+      },
+      "unknown": {
+        "pathogenic": 1,
+        "benign": 5,
+        "total": 6,
+        "pct_path": 16.7
+      }
+    },
+    "region_label": {
+      "Coding exon": {
+        "pathogenic": 22,
+        "benign": 83,
+        "total": 105,
+        "pct_path": 21.0
+      }
+    },
+    "variant_type": {
+      "SNV": {
+        "pathogenic": 22,
+        "benign": 82,
+        "total": 104,
+        "pct_path": 21.2
+      },
+      "Deletion": {
+        "pathogenic": 0,
+        "benign": 1,
+        "total": 1,
+        "pct_path": 0.0
+      }
+    }
+  },
+  "variant_type": {
+    "SNV": {
+      "pathogenic": 327,
+      "benign": 5327,
+      "total": 5654,
+      "pct_path": 5.8
+    },
+    "Deletion": {
+      "pathogenic": 86,
+      "benign": 109,
+      "total": 195,
+      "pct_path": 44.1
+    },
+    "Insertion": {
+      "pathogenic": 44,
+      "benign": 51,
+      "total": 95,
+      "pct_path": 46.3
+    }
+  },
+  "region": {
+    "Coding exon": {
+      "pathogenic": 376,
+      "benign": 3848,
+      "total": 4224,
+      "pct_path": 8.9
+    },
+    "Intronic": {
+      "pathogenic": 58,
+      "benign": 1255,
+      "total": 1313,
+      "pct_path": 4.4
+    },
+    "Exonic UTR/non-coding": {
+      "pathogenic": 23,
+      "benign": 384,
+      "total": 407,
+      "pct_path": 5.7
+    }
+  },
+  "biotype": {
+    "protein_coding": {
+      "pathogenic": 456,
+      "benign": 5486,
+      "total": 5942,
+      "pct_path": 7.7
+    },
+    "lncRNA": {
+      "pathogenic": 1,
+      "benign": 1,
+      "total": 2,
+      "pct_path": 50.0
+    }
+  },
+  "region_within_snv": {
+    "Coding exon": {
+      "pathogenic": 255,
+      "benign": 3834,
+      "total": 4089,
+      "pct_path": 6.2
+    },
+    "Intronic": {
+      "pathogenic": 52,
+      "benign": 1138,
+      "total": 1190,
+      "pct_path": 4.4
+    },
+    "Exonic UTR/non-coding": {
+      "pathogenic": 20,
+      "benign": 355,
+      "total": 375,
+      "pct_path": 5.3
+    }
+  },
+  "indel_frame": {
+    "frame-shifting length": {
+      "pathogenic": 125,
+      "benign": 132,
+      "total": 257,
+      "pct_path": 48.6
+    },
+    "in-frame length": {
+      "pathogenic": 5,
+      "benign": 28,
+      "total": 33,
+      "pct_path": 15.2
+    }
+  },
+  "review_stars": {
+    "1.0": {
+      "pathogenic": 209,
+      "benign": 4482,
+      "total": 4691,
+      "pct_path": 4.5
+    },
+    "2.0": {
+      "pathogenic": 211,
+      "benign": 887,
+      "total": 1098,
+      "pct_path": 19.2
+    },
+    "0.0": {
+      "pathogenic": 22,
+      "benign": 102,
+      "total": 124,
+      "pct_path": 17.7
+    },
+    "3.0": {
+      "pathogenic": 15,
+      "benign": 16,
+      "total": 31,
+      "pct_path": 48.4
+    }
+  },
+  "clnvc": {
+    "single_nucleotide_variant": {
+      "pathogenic": 327,
+      "benign": 5327,
+      "total": 5654,
+      "pct_path": 5.8
+    },
+    "Deletion": {
+      "pathogenic": 76,
+      "benign": 79,
+      "total": 155,
+      "pct_path": 49.0
+    },
+    "Duplication": {
+      "pathogenic": 40,
+      "benign": 45,
+      "total": 85,
+      "pct_path": 47.1
+    },
+    "Microsatellite": {
+      "pathogenic": 13,
+      "benign": 30,
+      "total": 43,
+      "pct_path": 30.2
+    },
+    "Insertion": {
+      "pathogenic": 1,
+      "benign": 6,
+      "total": 7,
+      "pct_path": 14.3
+    }
+  },
+  "mc": {
+    "synonymous_variant": {
+      "pathogenic": 3,
+      "benign": 3222,
+      "total": 3225,
+      "pct_path": 0.1
+    },
+    "intron_variant": {
+      "pathogenic": 48,
+      "benign": 1742,
+      "total": 1790,
+      "pct_path": 2.7
+    },
+    "missense_variant": {
+      "pathogenic": 93,
+      "benign": 431,
+      "total": 524,
+      "pct_path": 17.7
+    },
+    "nonsense": {
+      "pathogenic": 103,
+      "benign": 0,
+      "total": 103,
+      "pct_path": 100.0
+    },
+    "frameshift_variant": {
+      "pathogenic": 88,
+      "benign": 0,
+      "total": 88,
+      "pct_path": 100.0
+    },
+    "non-coding_transcript_variant": {
+      "pathogenic": 33,
+      "benign": 39,
+      "total": 72,
+      "pct_path": 45.8
+    },
+    "splice_donor_variant": {
+      "pathogenic": 49,
+      "benign": 0,
+      "total": 49,
+      "pct_path": 100.0
+    },
+    "5_prime_UTR_variant": {
+      "pathogenic": 8,
+      "benign": 27,
+      "total": 35,
+      "pct_path": 22.9
+    },
+    "splice_acceptor_variant": {
+      "pathogenic": 25,
+      "benign": 0,
+      "total": 25,
+      "pct_path": 100.0
+    },
+    "3_prime_UTR_variant": {
+      "pathogenic": 5,
+      "benign": 18,
+      "total": 23,
+      "pct_path": 21.7
+    },
+    "": {
+      "pathogenic": 1,
+      "benign": 4,
+      "total": 5,
+      "pct_path": 20.0
+    },
+    "inframe_deletion": {
+      "pathogenic": 1,
+      "benign": 1,
+      "total": 2,
+      "pct_path": 50.0
+    },
+    "genic_downstream_transcript_variant": {
+      "pathogenic": 0,
+      "benign": 1,
+      "total": 1,
+      "pct_path": 0.0
+    },
+    "genic_upstream_transcript_variant": {
+      "pathogenic": 0,
+      "benign": 1,
+      "total": 1,
+      "pct_path": 0.0
+    },
+    "inframe_insertion": {
+      "pathogenic": 0,
+      "benign": 1,
+      "total": 1,
+      "pct_path": 0.0
+    }
+  },
+  "vep_coverage_by_chromosome": {
+    "1": {
+      "covered": 573,
+      "labelled": 573,
+      "pct": 100.0
+    },
+    "2": {
+      "covered": 531,
+      "labelled": 579,
+      "pct": 91.7
+    },
+    "3": {
+      "covered": 2,
+      "labelled": 303,
+      "pct": 0.7
+    },
+    "4": {
+      "covered": 2,
+      "labelled": 175,
+      "pct": 1.1
+    },
+    "5": {
+      "covered": 4,
+      "labelled": 271,
+      "pct": 1.5
+    },
+    "6": {
+      "covered": 3,
+      "labelled": 233,
+      "pct": 1.3
+    },
+    "7": {
+      "covered": 4,
+      "labelled": 298,
+      "pct": 1.3
+    },
+    "8": {
+      "covered": 0,
+      "labelled": 215,
+      "pct": 0.0
+    },
+    "9": {
+      "covered": 2,
+      "labelled": 278,
+      "pct": 0.7
+    },
+    "10": {
+      "covered": 3,
+      "labelled": 220,
+      "pct": 1.4
+    },
+    "11": {
+      "covered": 2,
+      "labelled": 332,
+      "pct": 0.6
+    },
+    "12": {
+      "covered": 2,
+      "labelled": 257,
+      "pct": 0.8
+    },
+    "13": {
+      "covered": 3,
+      "labelled": 113,
+      "pct": 2.7
+    },
+    "14": {
+      "covered": 1,
+      "labelled": 174,
+      "pct": 0.6
+    },
+    "15": {
+      "covered": 2,
+      "labelled": 211,
+      "pct": 0.9
+    },
+    "16": {
+      "covered": 4,
+      "labelled": 317,
+      "pct": 1.3
+    },
+    "17": {
+      "covered": 2,
+      "labelled": 348,
+      "pct": 0.6
+    },
+    "18": {
+      "covered": 0,
+      "labelled": 89,
+      "pct": 0.0
+    },
+    "19": {
+      "covered": 5,
+      "labelled": 304,
+      "pct": 1.6
+    },
+    "20": {
+      "covered": 3,
+      "labelled": 127,
+      "pct": 2.4
+    },
+    "21": {
+      "covered": 0,
+      "labelled": 80,
+      "pct": 0.0
+    },
+    "22": {
+      "covered": 0,
+      "labelled": 125,
+      "pct": 0.0
+    },
+    "X": {
+      "covered": 0,
+      "labelled": 322,
+      "pct": 0.0
+    }
+  },
+  "gene_structure": {
+    "distinct_genes": 2462,
+    "genes_with_pathogenic": 360,
+    "genes_with_both_labels": 246,
+    "max_variants_in_one_gene": 82
+  },
+  "univariate_association": {
+    "vep_impact": {
+      "n": 1148,
+      "normalised_mutual_information": 0.8367,
+      "single_rule_accuracy": 0.9808,
+      "single_rule_recall_on_pathogenic": 0.7708,
+      "categories": 4
+    },
+    "vep_csq": {
+      "n": 1148,
+      "normalised_mutual_information": 0.7441,
+      "single_rule_accuracy": 0.9747,
+      "single_rule_recall_on_pathogenic": 0.7708,
+      "categories": 17
+    },
+    "sift": {
+      "n": 87,
+      "normalised_mutual_information": 0.408,
+      "single_rule_accuracy": 0.8276,
+      "single_rule_recall_on_pathogenic": 0.6087,
+      "categories": 4
+    },
+    "polyphen": {
+      "n": 92,
+      "normalised_mutual_information": 0.2921,
+      "single_rule_accuracy": 0.8261,
+      "single_rule_recall_on_pathogenic": 0.6,
+      "categories": 4
+    },
+    "mc_term": {
+      "n": 5944,
+      "normalised_mutual_information": 0.6435,
+      "single_rule_accuracy": 0.9677,
+      "single_rule_recall_on_pathogenic": 0.5799,
+      "categories": 15
+    },
+    "clnvc": {
+      "n": 5944,
+      "normalised_mutual_information": 0.1034,
+      "single_rule_accuracy": 0.9231,
+      "single_rule_recall_on_pathogenic": 0.0,
+      "categories": 5
+    },
+    "review_stars": {
+      "n": 5944,
+      "normalised_mutual_information": 0.087,
+      "single_rule_accuracy": 0.9231,
+      "single_rule_recall_on_pathogenic": 0.0,
+      "categories": 4
+    },
+    "variant_type": {
+      "n": 5944,
+      "normalised_mutual_information": 0.1009,
+      "single_rule_accuracy": 0.9231,
+      "single_rule_recall_on_pathogenic": 0.0,
+      "categories": 3
+    },
+    "region_label": {
+      "n": 5944,
+      "normalised_mutual_information": 0.0106,
+      "single_rule_accuracy": 0.9231,
+      "single_rule_recall_on_pathogenic": 0.0,
+      "categories": 3
+    },
+    "biotype": {
+      "n": 5944,
+      "normalised_mutual_information": 0.0008,
+      "single_rule_accuracy": 0.9231,
+      "single_rule_recall_on_pathogenic": 0.0,
+      "categories": 2
+    },
+    "frameshift_length": {
+      "n": 5944,
+      "normalised_mutual_information": 0.1055,
+      "single_rule_accuracy": 0.9231,
+      "single_rule_recall_on_pathogenic": 0.0,
+      "categories": 3
+    },
+    "n_genes": {
+      "n": 5944,
+      "normalised_mutual_information": 0.0012,
+      "single_rule_accuracy": 0.9231,
+      "single_rule_recall_on_pathogenic": 0.0,
+      "categories": 8
+    }
+  },
+  "majority_baseline_accuracy": 0.9231
+}

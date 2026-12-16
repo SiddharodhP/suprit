@@ -1,0 +1,90 @@
+{
+  "generated_at_utc": "2026-11-11T11:24:00+00:00",
+  "stage": "clinvar_annotation",
+  "source": {
+    "database": "NCBI ClinVar",
+    "file": "clinvar_GRCh38.vcf.gz",
+    "file_date": "2026-11-08",
+    "reference": "GRCh38",
+    "server_last_modified": null,
+    "assembly": "GRCh38",
+    "evidence_type": "database-reported clinical assertions by submitters"
+  },
+  "matching": {
+    "method": "exact match on CHROM, POS, REF and ALT",
+    "clinvar_alleles_read": 4619195,
+    "clinvar_records_skipped_no_alt": 1341,
+    "indigenomes_variants_total": 18016257,
+    "indigenomes_variants_matched": 17063,
+    "match_rate_percent": 0.0947,
+    "indigenomes_variants_unmatched": 17999194,
+    "positions_matching_coordinate_but_not_allele": 13319,
+    "note": "Unmatched means ClinVar holds no record for that exact allele. It is NOT evidence that the variant is benign or harmless."
+  },
+  "clinical_significance_distribution": {
+    "Uncertain significance": 10228,
+    "Likely benign": 5186,
+    "Conflicting classifications of pathogenicity": 640,
+    "Not provided": 224,
+    "Pathogenic": 172,
+    "Likely pathogenic": 168,
+    "Benign": 159,
+    "Benign/Likely benign": 142,
+    "Pathogenic/Likely pathogenic": 116,
+    "not provided": 15,
+    "drug response": 5,
+    "other": 3,
+    "Affects": 2,
+    "Likely pathogenic/Pathogenic, low penetrance": 1,
+    "Uncertain significance/VUS-high": 1,
+    "association": 1
+  },
+  "review_status_distribution": {
+    "1 star": 14017,
+    "2 star": 2528,
+    "0 star": 249,
+    "unmapped": 224,
+    "3 star": 45
+  },
+  "review_star_meaning": {
+    "4 star": "practice guideline",
+    "3 star": "reviewed by expert panel",
+    "2 star": "criteria provided, multiple submitters, no conflicts",
+    "1 star": "criteria provided, single submitter or conflicting",
+    "0 star": "no assertion criteria provided"
+  },
+  "clinvar_variant_type_distribution": {
+    "single nucleotide variant": 16605,
+    "Deletion": 228,
+    "Duplication": 119,
+    "Microsatellite": 101,
+    "Insertion": 10
+  },
+  "molecular_consequence_distribution": {
+    "missense variant": 10704,
+    "synonymous variant": 3495,
+    "intron variant": 3464,
+    "non-coding transcript variant": 2000,
+    "5 prime UTR variant": 633,
+    "3 prime UTR variant": 362,
+    "nonsense": 203,
+    "frameshift variant": 147,
+    "splice donor variant": 82,
+    "inframe deletion": 65,
+    "splice acceptor variant": 53,
+    "initiator codon variant": 22,
+    "inframe insertion": 18,
+    "inframe indel": 6,
+    "stop lost": 3,
+    "genic downstream transcript variant": 1,
+    "genic upstream transcript variant": 1
+  },
+  "limitations": [
+    "ClinVar records are submitted assertions, not experimental proof. A classification reflects what submitters reported and the review level it received.",
+    "Absence from ClinVar is not evidence of benignity. Most variants in any population catalogue have never been submitted to ClinVar.",
+    "Conflicting classifications exist in ClinVar and are reported as such rather than resolved here.",
+    "Matching requires identical allele representation. Differently normalised indels will not match; the count of coordinate-only matches is reported so this gap is visible.",
+    "A ClinVar assertion applies to the variant, not to any individual. This dataset contains no individual genotypes, so nothing here describes a person.",
+    "This project makes no clinical diagnosis and no treatment recommendation."
+  ]
+}

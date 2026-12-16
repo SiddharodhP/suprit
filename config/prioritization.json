@@ -1,0 +1,79 @@
+{
+  "_comment": [
+    "GenomePredict India - Phase 4 prioritisation configuration.",
+    "Every threshold and weight the engine uses is in this file, so the rules can be",
+    "changed and the pipeline re-run without editing any code. Re-run with:",
+    "    python -I src/prioritization/run_prioritization.py",
+    "",
+    "IMPORTANT: these settings control RESEARCH PRIORITISATION only. They do not",
+    "estimate pathogenicity, disease risk or any clinical property."
+  ],
+  "version": "1.1",
+  "thresholds": {
+    "_comment": "Minimum ClinVar review level before an assertion is allowed to drive a High or Low category. ClinVar stars: 0 = no assertion criteria, 1 = single submitter with criteria, 2 = multiple submitters no conflicts, 3 = expert panel, 4 = practice guideline.",
+    "min_review_stars_for_high": 1,
+    "min_review_stars_for_low": 1,
+    "min_review_stars_for_moderate": 0
+  },
+  "score": {
+    "_comment": [
+      "A transparent additive score, computed ONLY for variants that carry ClinVar or",
+      "VEP evidence. It is an ordering aid inside a category. It is NOT a probability,",
+      "NOT a pathogenicity estimate and has no absolute meaning. Every component that",
+      "contributed to a variant's score is recorded so the total can be reconstructed."
+    ],
+    "enabled": true,
+    "clinvar_class": {
+      "pathogenic": 40,
+      "conflicting": 25,
+      "uncertain": 15,
+      "benign": -20,
+      "other": 0
+    },
+    "per_review_star": 5,
+    "vep_impact": {
+      "HIGH": 35,
+      "MODERATE": 18,
+      "LOW": 5,
+      "MODIFIER": 0
+    },
+    "sift": {
+      "deleterious": 6,
+      "deleterious_low_confidence": 3,
+      "tolerated": -3,
+      "tolerated_low_confidence": -1
+    },
+    "polyphen": {
+      "probably_damaging": 6,
+      "possibly_damaging": 3,
+      "benign": -3,
+      "unknown": 0
+    },
+    "context": {
+      "protein_coding_gene": 5,
+      "region_cds": 5,
+      "region_exonic_noncoding_or_utr": 2,
+      "region_intronic": 0,
+      "region_intergenic": 0
+    }
+  },
+  "rules_enabled": {
+    "_comment": "Set any rule to false to switch it off. Rules are evaluated in the order listed in engine.py and the first match assigns the category.",
+    "H1_clinvar_pathogenic_reviewed": true,
+    "H2_clinvar_conflicting_reviewed": true,
+    "H3_vep_high_impact": true,
+    "M1_clinvar_pathogenic_unreviewed": true,
+    "M2_vep_moderate_impact": true,
+    "M3_clinvar_uncertain_significance": true,
+    "M4_coding_exon_unassessed": true,
+    "L1_clinvar_benign_reviewed": true,
+    "L2_vep_low_or_modifier_impact": true,
+    "L3_utr_or_noncoding_exon": true,
+    "M5_clinvar_unusable_in_coding_exon": true,
+    "L4_clinvar_unusable_in_noncoding_exon": true,
+    "I4_clinvar_unusable_elsewhere": true,
+    "I1_positional_evidence_only": true,
+    "I2_no_gene_annotation": true,
+    "I3_unclassified": true
+  }
+}
